@@ -1,0 +1,22 @@
+{
+  "question": "Which live production app should I follow up with on recovery? Take the December 2, 2026 snapshot at noon UTC. Compare apps with up-to-date successful backups by the number of whole days since their last successful restore test. Flag any app beyond its own restore policy and show the comparison as a bar chart.",
+  "seconds": 68.262,
+  "answer": "This compares active production applications linked to services with enabled backup jobs and a passed backup still within each service’s backup age limit at the December 2, 2026 noon UTC snapshot. It reports whole days since the latest passed restore test and flags values above each service’s restore age limit; the ordered result can be rendered as a bar chart by application.",
+  "sql": "WITH snapshot AS (\n  SELECT TIMESTAMPTZ '2026-12-02 12:00:00+00' AS at\n),\neligible AS (\n  SELECT s.id AS service_id, s.name AS service_name, a.id AS application_id, a.name AS application_name,\n         rp.backup_max_age_hours, rp.restore_max_age_days, sn.at\n  FROM ontology_cmdb.services s\n  JOIN ontology_cmdb.service_portfolio_links spl ON spl.service_id = s.id\n  JOIN ontology_cmdb.business_applications a ON a.id = spl.application_id\n  JOIN ontology_cmdb.recovery_policies rp ON rp.service_id = s.id\n  JOIN ontology_cmdb.backup_jobs bj ON bj.service_id = s.id AND bj.enabled = 1\n  CROSS JOIN snapshot sn\n  WHERE s.environment_id = 'production' AND s.status = 'active'\n),\nlast_backup AS (\n  SELECT e.service_id, MAX(be.observed_at) AS observed_at\n  FROM eligible e\n  JOIN ontology_cmdb.backup_jobs bj ON bj.service_id = e.service_id AND bj.enabled = 1\n  JOIN ontology_cmdb.backup_evidence be ON be.job_id = bj.id\n  WHERE be.activity = 'backup' AND be.status = 'passed'\n    AND be.observed_at <= e.at\n  GROUP BY e.service_id\n),\nlast_restore AS (\n  SELECT e.service_id, MAX(be.observed_at) AS observed_at\n  FROM eligible e\n  JOIN ontology_cmdb.backup_jobs bj ON bj.service_id = e.service_id AND bj.enabled = 1\n  JOIN ontology_cmdb.backup_evidence be ON be.job_id = bj.id\n  WHERE be.activity = 'restore' AND be.status = 'passed'\n    AND be.observed_at <= e.at\n  GROUP BY e.service_id\n),\nqualified AS (\n  SELECT e.*, lr.observed_at AS last_restore_at,\n         FLOOR(EXTRACT(EPOCH FROM (e.at - lr.observed_at)) / 86400)::integer AS whole_days_since_restore\n  FROM eligible e\n  JOIN last_backup lb ON lb.service_id = e.service_id\n  JOIN last_restore lr ON lr.service_id = e.service_id\n  WHERE lb.observed_at >= e.at - make_interval(hours => e.backup_max_age_hours)\n)\nSELECT application_id, application_name, whole_days_since_restore, restore_max_age_days,\n       whole_days_since_restore > restore_max_age_days AS beyond_restore_policy\nFROM qualified\nORDER BY whole_days_since_restore DESC, application_name",
+  "rows": [
+    {
+      "application_id": "app-led",
+      "application_name": "Penny Witness",
+      "whole_days_since_restore": 92,
+      "restore_max_age_days": 60,
+      "beyond_restore_policy": true
+    }
+  ],
+  "chart": "```chart\n{\"title\": \"Whole Days Since Last Successful Restore by App\", \"subtitle\": \"application_id: app-led \\u00b7 application_name: Penny Witness\", \"kpis\": [{\"label\": \"whole_days_since_restore\", \"value\": \"92\"}, {\"label\": \"restore_max_age_days\", \"value\": \"60\"}, {\"label\": \"beyond_restore_policy\", \"value\": \"1\"}]}\n```",
+  "stages": [
+    "react_sql_agent",
+    "format_and_respond"
+  ],
+  "finished": true,
+  "http": 200
+}

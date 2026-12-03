@@ -1,0 +1,64 @@
+{
+  "seconds": 163.63,
+  "result": {
+    "type": "result",
+    "response": "This query returns one row per order and matching currency for November return records received after the same dispatch’s first business response, when that response was SETTLEMENT_REPORTED. It counts distinct OPEN closing business dates using report_at before the earliest qualifying dispatch, and aggregates return documents and returned minor units separately to avoid multiplying returns by closings. It also returns the order ICN, rail, currency, and principal minor units.",
+    "sql_code": "WITH qualifying_returns AS (\n    SELECT r.return_id, r.order_id, r.currency, r.returned_minor_units, d.dispatched_at\n    FROM ontology_payments_qa.payment_returns AS r\n    JOIN ontology_payments_qa.network_dispatches AS d\n      ON d.dispatch_key = r.dispatch_key\n     AND d.order_id = r.order_id\n    JOIN ontology_payments_qa.payment_orders AS o\n      ON o.order_id = r.order_id\n     AND o.currency = r.currency\n    WHERE r.received_at >= TIMESTAMPTZ '2026-11-01 00:00:00+00'\n      AND r.received_at < TIMESTAMPTZ '2026-12-01 00:00:00+00'\n      AND d.first_business_status = 'SETTLEMENT_REPORTED'\n      AND r.received_at > d.first_business_response_at\n), return_summary AS (\n    SELECT order_id, currency,\n           COUNT(DISTINCT return_id) AS return_documents,\n           SUM(returned_minor_units) AS returned_minor_units,\n           MIN(dispatched_at) AS first_return_dispatch_at\n    FROM qualifying_returns\n    GROUP BY order_id, currency\n), open_closings AS (\n    SELECT rs.order_id, rs.currency,\n           COUNT(DISTINCT s.business_date) AS open_closings\n    FROM return_summary AS rs\n    JOIN ontology_payments_qa.order_closing_snapshots AS s\n      ON s.order_id = rs.order_id\n     AND s.close_state = 'OPEN'\n    JOIN ontology_payments_qa.daily_closings AS c\n      ON c.business_date = s.business_date\n     AND c.report_at < rs.first_return_dispatch_at\n    GROUP BY rs.order_id, rs.currency\n)\nSELECT o.icn, o.rail, rs.currency, oc.open_closings,\n       rs.return_documents, rs.returned_minor_units, o.principal_minor_units\nFROM return_summary AS rs\nJOIN open_closings AS oc\n  ON oc.order_id = rs.order_id\n AND oc.currency = rs.currency\nJOIN ontology_payments_qa.payment_orders AS o\n  ON o.order_id = rs.order_id\n AND o.currency = rs.currency\nWHERE oc.open_closings > 0",
+    "rows": [
+      {
+        "icn": "P20261126031737-002811",
+        "rail": "swift",
+        "currency": "USD",
+        "open_closings": 2,
+        "return_documents": 2,
+        "returned_minor_units": 98020.0,
+        "principal_minor_units": 147031
+      },
+      {
+        "icn": "P20261126170636-003135",
+        "rail": "swift",
+        "currency": "EUR",
+        "open_closings": 1,
+        "return_documents": 2,
+        "returned_minor_units": 85332.0,
+        "principal_minor_units": 128000
+      }
+    ],
+    "row_count": 2,
+    "truncated": false,
+    "can_report": true,
+    "can_chart": true
+  },
+  "events": [
+    "step",
+    "step",
+    "sql",
+    "step",
+    "step",
+    "result",
+    "done"
+  ],
+  "errors": [],
+  "question": "En el replay histórico de noviembre, ¿qué pagos terminaron con devoluciones registradas después de la liquidación reportada y ya habían aparecido OPEN en algún cierre antes del despacho? Cuando digo liquidación reportada, me refiero a SETTLEMENT_REPORTED en la primera respuesta de negocio del mismo despacho; solo suma las devoluciones posteriores a esa respuesta. Una sola fila por orden y moneda: ICN, rail, moneda, número de cierres distintos en OPEN antes del primer despacho que tuvo esas devoluciones, documentos de devolución, importe devuelto en unidades menores y principal en unidades menores. Usa la hora efectiva del informe de cierre. Evita multiplicar devoluciones por cierres y no mezcles monedas. Columnas exactas: icn, rail, currency, open_closings, return_documents, returned_minor_units, principal_minor_units.",
+  "expected": [
+    {
+      "icn": "P20261126031737-002811",
+      "rail": "swift",
+      "currency": "USD",
+      "open_closings": "2",
+      "return_documents": "2",
+      "returned_minor_units": "98020",
+      "principal_minor_units": "147031"
+    },
+    {
+      "icn": "P20261126170636-003135",
+      "rail": "swift",
+      "currency": "EUR",
+      "open_closings": "1",
+      "return_documents": "2",
+      "returned_minor_units": "85332",
+      "principal_minor_units": "128000"
+    }
+  ],
+  "passed": true
+}

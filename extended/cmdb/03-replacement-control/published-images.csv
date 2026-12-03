@@ -1,0 +1,5 @@
+ci_id,published_at,reported_hostname,ne_code,published_firmware,selected_event_id
+ci-storage-f91,2026-12-01T21:02:00Z,forge-array-05,SIM-NE-688,8.1,sim-reconcile-f91
+ci-storage-f92,2026-12-02T08:37:00Z,forge-array-05,SIM-NE-688,8.1,sim-reconcile-f92
+ci-storage-c36,2026-12-01T09:10:00Z,shield-array-03,SIM-NE-592,7.9,rv-q75
+ci-storage-c37,2026-12-02T09:10:00Z,shield-array-03,SIM-NE-592,8.1,rv-q76

@@ -1,0 +1,61 @@
+{
+  "pass_rows": false,
+  "expected": [
+    {
+      "hostname": "harbor-array-01",
+      "ne_code": "SIM-NE-370",
+      "ci_count": 2,
+      "assets": 2,
+      "recommendation": "keep separate"
+    },
+    {
+      "hostname": "ledger-array-02",
+      "ne_code": "SIM-NE-421",
+      "ci_count": 2,
+      "assets": 1,
+      "recommendation": "merge candidate"
+    },
+    {
+      "hostname": "reserve-array-04",
+      "ne_code": "SIM-NE-651",
+      "ci_count": 2,
+      "assets": 1,
+      "recommendation": "more evidence"
+    },
+    {
+      "hostname": "shield-array-03",
+      "ne_code": "SIM-NE-592",
+      "ci_count": 2,
+      "assets": 1,
+      "recommendation": "review reconciliation"
+    }
+  ],
+  "rows": [],
+  "sql": "WITH latest_image AS (SELECT DISTINCT ON (p.ci_id) p.ci_id, p.reported_hostname, p.ne_code FROM ontology_cmdb.published_ci_images AS p WHERE p.published_at::timestamptz <= TIMESTAMPTZ '2026-12-02 12:00:00+00' ORDER BY p.ci_id, p.published_at::timestamptz DESC), eligible AS (SELECT li.* FROM latest_image AS li JOIN ontology_cmdb.cis AS c ON c.id = li.ci_id WHERE c.status = 'active' AND c.environment_id = 'production' AND c.class_id = 'storage'), evidence AS (SELECT e.ci_id, e.decision, e.method, o.observation_id, o.source_id, o.source_record_key, o.captured_at, o.reported_firmware, r.asset_id FROM ontology_cmdb.ci_reconciliation_events AS e JOIN ontology_cmdb.source_asset_observations AS o ON o.observation_id = e.observation_id LEFT JOIN ontology_cmdb.physical_asset_registry AS r ON r.manufacturer = o.reported_manufacturer AND r.serial_number = o.reported_serial AND r.recorded_at::timestamptz <= TIMESTAMPTZ '2026-12-02 12:00:00+00' WHERE e.decided_at::timestamptz <= TIMESTAMPTZ '2026-12-02 12:00:00+00' AND o.captured_at::timestamptz <= TIMESTAMPTZ '2026-12-02 12:00:00+00') SELECT x.reported_hostname AS hostname, x.ne_code, COUNT(DISTINCT x.ci_id) AS ci_count, COUNT(DISTINCT ev.asset_id) AS assets, CASE WHEN EXISTS (SELECT 1 FROM eligible AS x1 JOIN evidence AS a ON a.ci_id = x1.ci_id JOIN eligible AS x2 ON x2.reported_hostname = x1.reported_hostname AND x2.ne_code = x1.ne_code JOIN evidence AS b ON b.ci_id = x2.ci_id AND b.source_id = a.source_id AND b.source_record_key = a.source_record_key AND b.ci_id <> a.ci_id AND b.captured_at::timestamptz > a.captured_at::timestamptz AND b.reported_firmware IS DISTINCT FROM a.reported_firmware WHERE x1.reported_hostname = x.reported_hostname AND x1.ne_code = x.ne_code) THEN 'review reconciliation' WHEN COUNT(DISTINCT x.ci_id) FILTER (WHERE ev.observation_id IS NULL OR ev.asset_id IS NULL OR ev.decision = 'unresolved' OR ev.method IN ('hostname_fallback', 'none')) > 0 THEN 'more evidence' WHEN COUNT(DISTINCT x.ci_id) > 1 AND COUNT(DISTINCT ev.asset_id) = 1 AND COUNT(DISTINCT x.ci_id) FILTER (WHERE ev.asset_id IS NOT NULL) = COUNT(DISTINCT x.ci_id) THEN 'merge candidate' WHEN COUNT(DISTINCT x.ci_id) > 1 AND COUNT(DISTINCT ev.asset_id) = COUNT(DISTINCT x.ci_id) THEN 'keep separate' ELSE 'more evidence' END AS recommendation FROM eligible AS x LEFT JOIN evidence AS ev ON ev.ci_id = x.ci_id GROUP BY x.reported_hostname, x.ne_code ORDER BY x.reported_hostname, x.ne_code",
+  "response": "Groups active production storage CIs by hostname and NE using each CI’s latest published image at the cutoff. It evaluates reconciliation decisions and source captures through the same cutoff, matches physical assets by manufacturer and serial, and keeps unmatched captures in the evidence review. Recommendations flag changed-firmware source-record reuse for reconciliation review, incomplete mappings for more evidence, a shared confirmed asset as a merge candidate, and distinct confirmed assets to keep separate.",
+  "seconds": 136.2,
+  "errors": [],
+  "timeline": [
+    [
+      "react_sql_agent",
+      "start",
+      0.3
+    ],
+    [
+      "react_sql_agent",
+      "end",
+      136.2
+    ],
+    [
+      "format_and_respond",
+      "start",
+      136.2
+    ],
+    [
+      "format_and_respond",
+      "end",
+      136.2
+    ]
+  ],
+  "question": "What production storage CIs share a hostname and NE in the published CMDB as of December 2, 2026 at 12:00 UTC? I need to know which groups to keep separate, which are merge candidates, which need reconciliation review, and where we need more evidence. Check the physical registry and the source capture behind each published record. If the same source record got a new CI after a firmware change, flag that for reconciliation review rather than calling it a routine merge. Don't assume that a missing serial belongs to the other CI. Report one row per hostname and NE with columns hostname, ne_code, ci_count, assets (distinct physical assets supported by evidence), and recommendation (keep separate, merge candidate, review reconciliation, or more evidence). Briefly explain the evidence and suggested next action for each. Don't change anything. In the CMDB source the evidence tables are published_ci_images, ci_reconciliation_events, source_asset_observations and physical_asset_registry. Prefer one SQL query and preserve captures without a registry match. Apply the same cutoff to evidence. Use the latest published image per active CI. Match physical evidence by manufacturer and serial. Distinguish completeness from cardinality: two CIs mapping to the same single independently confirmed asset, with no missing evidence, is a merge candidate, not insufficient evidence. A missing or unconfirmed per-CI mapping is more evidence. Scope source record keys to the originating source."
+}

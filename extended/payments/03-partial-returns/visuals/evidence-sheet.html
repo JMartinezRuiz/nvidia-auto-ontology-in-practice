@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Partial returns after reported settlement | Payment Lab evidence</title>
+<style>
+    *{box-sizing:border-box}body{margin:0;background:#ecf1f6;color:#152d43;font:16px system-ui,sans-serif}
+    main{max-width:1100px;margin:26px auto 34px;padding:30px 34px;background:#fff;border:1px solid #d4e0eb;border-radius:14px}
+    .eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#246281;font-weight:750;margin:0}
+    h1{font-size:42px;letter-spacing:-.035em;margin:7px 0;line-height:1.1}.subtitle{margin:0;color:#435e76}
+    .tiles{display:flex;gap:10px;margin:21px 0}.tile{flex:1;padding:13px;background:#edf6fc;border:1px solid #cfe1ef;border-radius:8px;font-size:16px;font-weight:700}
+    .method{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:20px 0 12px}.method div{border-top:2px solid #acceea;padding-top:8px;color:#36536c;font-size:13px}
+    .method strong{display:block;color:#142d43;font-size:14px;margin-bottom:3px}
+    .figures{display:grid;place-items:center;gap:10px;margin:13px 0}.figures img{display:block;width:min(760px, 100%);height:auto}
+    table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0 14px}td,th{text-align:left;padding:7px 10px;border-bottom:1px solid #deebf4}
+    th{background:#eff5fa;color:#203b54}td:nth-last-child(-n+3),th:nth-last-child(-n+3){text-align:right;font-variant-numeric:tabular-nums}
+    .note{font-size:12px;color:#455f75;margin:15px 0 0}.note a{color:#235b88}
+    @media(max-width:800px){main{margin:8px;padding:20px}.method{grid-template-columns:1fr}h1{font-size:30px}.tile{padding:8px;font-size:13px}}
+    </style><main>
+<p class="eyebrow">Payment Lab / case 03 · Reconstructed evidence sheet</p><h1>Partial returns after reported settlement</h1><p class="subtitle">Two currencies, with the chronology proven on each exact dispatch</p>
+<section class="tiles"><div class="tile">2 orders</div><div class="tile">4 return documents</div><div class="tile">14 / 14 values match</div></section>
+<table><thead><tr><th>Currency</th><th>Prior OPEN closes</th><th>Documents</th><th>Principal</th><th>Returned</th><th>Not returned</th></tr></thead><tbody><tr><td>USD</td><td>2</td><td>2</td><td>1,470.31</td><td>980.20</td><td>490.11</td></tr><tr><td>EUR</td><td>1</td><td>2</td><td>1,280.00</td><td>853.32</td><td>426.68</td></tr></tbody></table>
+<section class="figures"><img src="payment-return-amount-bridge.svg" alt="payment return amount bridge"><img src="qualified-return-event-order.svg" alt="qualified return event order"></section>
+<section class="method"><div><strong>Evidence chain</strong>Prior OPEN close → qualifying dispatch → its first business response → return receipt.</div><div><strong>Separate grains</strong>Aggregate return documents and closing days separately before joining per order and currency.</div><div><strong>Control finding</strong>The strict ET / partial-only interpretation gives the same results; the model SQL used UTC.</div></section>
+<p class="note">Original model SSE and generated SQL are preserved, but not an exact-run product screenshot. <a href="../README.md">Full case notes and evidence</a>.</p>
+</main></html>

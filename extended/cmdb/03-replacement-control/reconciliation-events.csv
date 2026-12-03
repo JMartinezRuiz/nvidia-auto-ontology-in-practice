@@ -1,0 +1,5 @@
+event_id,observation_id,ci_id,reconciliation_identity,decided_at,decision,method
+sim-reconcile-f91,sim-observation-f91,ci-storage-f91,RID-F91,2026-12-01T21:01:00Z,created,serial
+sim-reconcile-f92,sim-observation-f92,ci-storage-f92,RID-F92,2026-12-02T08:36:00Z,created,serial
+rv-q75,q75,ci-storage-c36,RID-C36,2026-12-01T09:05:00Z,created,serial
+rv-q76,q76,ci-storage-c37,RID-C37,2026-12-02T09:05:00Z,created,hostname_fallback

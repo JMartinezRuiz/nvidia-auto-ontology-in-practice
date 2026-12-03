@@ -1,0 +1,2 @@
+change_ref,service_id,ne_code,component_slot,removed_asset_id,installed_asset_id,effective_at,status
+SIM-CHG-232,svc-fra-prd,SIM-NE-688,A,sim-inv-911,sim-inv-912,2026-12-02T08:15:00Z,completed

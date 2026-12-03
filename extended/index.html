@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NVIDIA Auto Ontology · Evidence dossier</title>
+<style>
+:root{color-scheme:light;--paper:#f4f7fb;--ink:#14263b;--muted:#455d75;--border:#d2deeb}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1040px;padding:42px 24px;margin:auto}.kicker{font-size:.76rem;letter-spacing:.15em;font-weight:750;color:var(--muted)}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.08;letter-spacing:-.04em;margin:.4em 0 .3em}h2{margin:1.5em 0 .55em}h3{margin:.2em 0 .45em}
+p{max-width:75ch;color:var(--muted)}a{color:#104685;text-underline-offset:3px}a:focus-visible{outline:2px solid #104685;outline-offset:3px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}.case{background:#fff;border:1px solid var(--border);border-radius:10px;padding:16px}
+.case p{margin:.3em 0 1em}.case small{font-weight:700;color:#3d5b76}.case a+a{margin-left:.7em}
+figure{margin:10px 0 0}figure img{width:100%;height:auto;display:block}.foot{border-top:1px solid var(--border);margin-top:2rem;padding-top:1rem}
+</style></head><body><main>
+<div class="kicker">LOCAL EVIDENCE · SYNTHETIC DATA · v1.3.0</div>
+<h1>NVIDIA Auto Ontology<br>Evidence dossier</h1>
+<p>Open an investigation to see the exact prompt, SQL, validated outputs and source provenance. Reconstruction sheets are labeled; they are not passed off as native chat screenshots.</p>
+<p><a href="../EXTENDED.md#screenshot-guide">Screenshot guide</a> · <a href="README.md">Full dossier index</a> · <a href="technical/01-runtime-and-query-lifecycle.md">Runtime and query lifecycle</a> · <a href="technical/02-database-layout-and-reproduction.md">Database layout and reproduction</a> · <a href="schema/">Schema files</a></p>
+<h2>Payments Router</h2>
+<section class="grid">
+<article class="case"><small>01 · REPORT</small><h3>Weekly SWIFT volume</h3><p>1,059 payments, grouped by original message family and direction.</p><a href="payments/01-weekly-swift/README.md">Walkthrough</a><a href="payments/01-weekly-swift/visuals/swift-weekly-results.png">Native result</a></article>
+<article class="case"><small>02 · AUDIT</small><h3>Monthly SWIFT and Fedwire</h3><p>17,740 orders across the observed window; 91 outbound orders shift calendar month if intake is used.</p><a href="payments/02-monthly-audit/README.md">Walkthrough</a><a href="payments/02-monthly-audit/visuals/evidence-sheet-reconstructed.png">Evidence sheet</a></article>
+<article class="case"><small>03 · INVESTIGATE</small><h3>Partial returns after settlement</h3><p>Four qualifying return documents for two orders in an isolated QA replay.</p><a href="payments/03-partial-returns/README.md">Walkthrough</a><a href="payments/03-partial-returns/visuals/evidence-sheet-reconstructed.png">Evidence sheet</a></article>
+</section>
+<h2>CMDB Registry</h2>
+<section class="grid">
+<article class="case"><small>01 · INVENTORY</small><h3>Service instances</h3><p>42 deployments, not 42 logical applications.</p><a href="cmdb/01-inventory/README.md">Walkthrough</a></article>
+<article class="case"><small>02 · RECONCILE</small><h3>Apparent duplicates</h3><p>Similar-looking records can be distinct hardware or one physical asset.</p><a href="cmdb/02-reconciliation/README.md">Walkthrough</a></article>
+<article class="case"><small>03 · CONTROL ONLY</small><h3>Replacement or identity split?</h3><p>Independent temporal control with negative cases; no new model run.</p><a href="cmdb/03-replacement-control/README.md">Walkthrough</a></article>
+</section>
+<h2>The database boundaries</h2>
+<figure><a href="diagrams/architecture-databases.svg"><img src="diagrams/architecture-databases.png" alt="Physical and query-layer databases behind the two labs"></a></figure>
+<p class="foot">Original app captures: <a href="shared-captures/payment-router-monitor.png">Payments monitor</a> · <a href="shared-captures/cmdb-inventory.png">CMDB inventory</a>. The browser may open or download Markdown files as plain text.</p>
+</main></body></html>

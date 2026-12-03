@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="176" viewBox="0 0 740 176" role="img" aria-label="CMDB recovery | December 2, 2026, noon UTC">
+<rect x="1" y="1" width="738" height="174" rx="8" fill="#fff" stroke="#d0d7de"/>
+<g font-family="Arial, sans-serif" font-size="14" fill="#24292f">
+<text x="21" y="29" font-size="17" font-weight="700">CMDB recovery | December 2, 2026, noon UTC</text>
+<rect x="16" y="42" width="708" height="29" fill="#f0f3f5"/>
+<text x="22" y="62" font-weight="700">Application</text>
+<text x="255" y="62" font-weight="700">Days since last restore</text>
+<text x="488" y="62" font-weight="700">Overdue</text>
+<text x="22" y="91" >Always Monday Pay</text>
+<text x="255" y="91" >20.25</text>
+<text x="488" y="91" >No</text>
+<path d="M16 102H724" stroke="#d8dee4"/>
+<text x="22" y="123" >Penny Witness</text>
+<text x="255" y="123" >92.25</text>
+<text x="488" y="123" >Yes</text>
+<path d="M16 134H724" stroke="#d8dee4"/>
+<text x="22" y="164" font-size="12" fill="#57606a">Rendered from the saved Auto Ontology result</text>
+</g></svg>

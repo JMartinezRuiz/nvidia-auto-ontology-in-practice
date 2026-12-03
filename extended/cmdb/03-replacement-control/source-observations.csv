@@ -1,0 +1,5 @@
+observation_id,source_id,source_record_key,captured_at,reported_hostname,reported_manufacturer,reported_serial,reported_firmware
+sim-observation-f91,discover,scan-152,2026-12-01T21:00:00Z,forge-array-05,Tin Can Storage,TC-95-OLD,8.1
+sim-observation-f92,discover,scan-152,2026-12-02T08:35:00Z,forge-array-05,Tin Can Storage,TC-95-NEW,8.1
+q75,discover,scan-094,2026-12-01T09:00:00Z,shield-array-03,Tin Can Storage,TC-93-A,7.9
+q76,discover,scan-094,2026-12-02T09:00:00Z,shield-array-03,Tin Can Storage,TC-93-A,8.1

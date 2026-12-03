@@ -1,0 +1,53 @@
+{
+  "kind": "new_native_ui_reproduction",
+  "question": "What production storage CIs share a hostname and NE in the published CMDB as of December 2, 2026 at 12:00 UTC? I need to know which groups to keep separate, which are merge candidates, which need reconciliation review, and where we need more evidence. Check the physical registry and the source capture behind each published record. If the same source record got a new CI after a firmware change, flag that for reconciliation review rather than calling it a routine merge. Don't assume that a missing serial belongs to the other CI. Report one row per hostname and NE with columns hostname, ne_code, ci_count, assets (distinct physical assets supported by evidence), and recommendation (keep separate, merge candidate, review reconciliation, or more evidence). Briefly explain the evidence and suggested next action for each. Don't change anything. In the CMDB source the evidence tables are published_ci_images, ci_reconciliation_events, source_asset_observations and physical_asset_registry. Prefer one SQL query and preserve captures without a registry match. Use the latest published image for each active CI, linked to its selected event and source observation. Do not add a class filter: the published_ci_images dataset already contains the storage-scope fixtures. The same source key is scoped by source_id. Count distinct physical assets separately from the number of CIs with a registry match. If both CIs have a confirmed match to the same asset, that is enough to call it a merge candidate unless the firmware split takes precedence. Use manufacturer and serial for physical matches.",
+  "elapsed_seconds": 51.867,
+  "target": "sole_default_cmdb_source",
+  "response": "For each hostname and NE, this query uses the latest published image per active CI at or before 2026-12-02 12:00 UTC, follows its selected reconciliation event to the source observation, and left joins the physical registry by manufacturer and serial. The assets value counts distinct matched registry assets, while recommendation explains the evidence and suggested next action; a same-source-record firmware split takes precedence over a merge candidate. Unmatched source captures remain in the results, and no data is changed.",
+  "rows": [
+    {
+      "hostname": "harbor-array-01",
+      "ne_code": "SIM-NE-370",
+      "ci_count": 2,
+      "assets": 2,
+      "recommendation": "keep separate: CIs match distinct registered physical assets; retain separate identities"
+    },
+    {
+      "hostname": "ledger-array-02",
+      "ne_code": "SIM-NE-421",
+      "ci_count": 2,
+      "assets": 1,
+      "recommendation": "merge candidate: all CIs match the same registered physical asset; review and merge duplicate identities"
+    },
+    {
+      "hostname": "reserve-array-04",
+      "ne_code": "SIM-NE-651",
+      "ci_count": 2,
+      "assets": 1,
+      "recommendation": "more evidence: at least one CI lacks a manufacturer and serial registry match; obtain identifying evidence before merging or separating"
+    },
+    {
+      "hostname": "shield-array-03",
+      "ne_code": "SIM-NE-592",
+      "ci_count": 2,
+      "assets": 1,
+      "recommendation": "review reconciliation: the same source record is linked to multiple CIs with different published firmware; reconcile the firmware split before deciding identity"
+    }
+  ],
+  "observed_events": [
+    "step",
+    "sql",
+    "result",
+    "charts"
+  ],
+  "rows_as_received": [
+    "[{\"hostname\":\"harbor-array-01\",\"ne_code\":\"SIM-NE-370\",\"ci_count\":2,\"assets\":2,\"recommendation\":\"keep separate: CIs match distinct registered physical assets; retain separate identities\"},{\"hostname\":\"ledger-array-02\",\"ne_code\":\"SIM-NE-421\",\"ci_count\":2,\"assets\":1,\"recommendation\":\"merge candidate: all CIs match the same registered physical asset; review and merge duplicate identities\"},{\"hostname\":\"reserve-array-04\",\"ne_code\":\"SIM-NE-651\",\"ci_count\":2,\"assets\":1,\"recommendation\":\"more evidence: at least one CI lacks a manufacturer and serial registry match; obtain identifying evidence before merging or separating\"},{\"hostname\":\"shield-array-03\",\"ne_code\":\"SIM-NE-592\",\"ci_count\":2,\"assets\":1,\"recommendation\":\"review reconciliation: the same source record is linked to multiple CIs with different published firmware; reconcile the firmware split before deciding identity\"}]"
+  ],
+  "verification": {
+    "exact_group_count": 4,
+    "matched_group_keys": 4,
+    "matched_ci_and_asset_counts": 4,
+    "matched_disposition_prefixes": 4,
+    "control": "../../cmdb/02-reconciliation/control-result.csv"
+  }
+}

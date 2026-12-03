@@ -1,0 +1,3 @@
+change_ref,asset_id,effective_at,to_state
+SIM-CHG-232,sim-inv-911,2026-12-02T08:15:00Z,retired
+SIM-CHG-232,sim-inv-912,2026-12-02T08:15:00Z,in_service

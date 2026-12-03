@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img" aria-labelledby="title"><title id="title">42 service instances, not 42 apps</title>
+<g font-family="system-ui,-apple-system,sans-serif">
+<rect x="0" y="0" width="900" height="400" rx="16" fill="#f4f7f9" stroke="none"/>
+<text x="35" y="48" font-size="31" font-weight="700" fill="#172e40" text-anchor="start">42 service instances, not 42 apps</text>
+<text x="36" y="76" font-size="15" font-weight="400" fill="#40576a" text-anchor="start">Actual model result  |  Independent count  |  Synthetic snapshot</text>
+<text x="36" y="136" font-size="16" font-weight="650" fill="#172e40" text-anchor="start">Production</text>
+<rect x="206" y="116" width="495" height="24" rx="5" fill="#e6edf0" stroke="none"/>
+<rect x="206" y="116" width="475" height="24" rx="5" fill="#28756c" stroke="none"/>
+<text x="718" y="136" font-size="18" font-weight="750" fill="#172e40" text-anchor="start">19</text>
+<text x="36" y="191" font-size="16" font-weight="650" fill="#172e40" text-anchor="start">Preproduction</text>
+<rect x="206" y="171" width="495" height="24" rx="5" fill="#e6edf0" stroke="none"/>
+<rect x="206" y="171" width="175" height="24" rx="5" fill="#28756c" stroke="none"/>
+<text x="718" y="191" font-size="18" font-weight="750" fill="#172e40" text-anchor="start">7</text>
+<text x="36" y="246" font-size="16" font-weight="650" fill="#172e40" text-anchor="start">Development</text>
+<rect x="206" y="226" width="495" height="24" rx="5" fill="#e6edf0" stroke="none"/>
+<rect x="206" y="226" width="200" height="24" rx="5" fill="#28756c" stroke="none"/>
+<text x="718" y="246" font-size="18" font-weight="750" fill="#172e40" text-anchor="start">8</text>
+<text x="36" y="301" font-size="16" font-weight="650" fill="#172e40" text-anchor="start">Recovery</text>
+<rect x="206" y="281" width="495" height="24" rx="5" fill="#e6edf0" stroke="none"/>
+<rect x="206" y="281" width="200" height="24" rx="5" fill="#28756c" stroke="none"/>
+<text x="718" y="301" font-size="18" font-weight="750" fill="#172e40" text-anchor="start">8</text>
+<text x="36" y="363" font-size="14" font-weight="400" fill="#40576a" text-anchor="start">All environments and states. The portfolio contains 22 applications.</text>
+</g></svg>

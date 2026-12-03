@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">CMDB Registry</title>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#075e58"/>
+  <g fill="none" stroke="#e3faf3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="15" y="17" width="21" height="30" rx="4"/>
+    <path d="M22 25h7M22 32h7M22 39h7M36 32h5"/>
+    <circle cx="46" cy="32" r="5"/>
+  </g>
+</svg>

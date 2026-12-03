@@ -1,0 +1,5 @@
+id,name,class_id,environment_id,status,service_id,criticality
+ci-storage-c36,Storage Controller C36,store,production,active,svc-fra-prd,P2
+ci-storage-c37,Storage Controller C37,store,production,active,svc-fra-prd,P2
+ci-storage-f91,Storage Controller F91,store,production,retired,svc-fra-prd,P2
+ci-storage-f92,Storage Controller F92,store,production,active,svc-fra-prd,P2

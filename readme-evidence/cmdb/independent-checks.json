@@ -1,0 +1,56 @@
+{
+  "dataset": "Synthetic CMDB v5 source snapshot",
+  "inventory": {
+    "scope": "Service instances in all environments and statuses",
+    "method": "Read-only count of raw SQLite services records.",
+    "expected": [
+      {
+        "service_instance_count": 42
+      }
+    ],
+    "observed_match": true
+  },
+  "harbor": {
+    "scope": "Published CMDB records named harbor-array-01 at or before 2026-12-02 12:00 UTC.",
+    "method": "For each current published record, use its selected reconciliation event and that event's scanner observation; match the physical inventory by observed manufacturer and serial.",
+    "expected": [
+      {
+        "ci_id": "ci-storage-a17",
+        "serial": "TC-91-A",
+        "asset_id": "sim-inv-901",
+        "slot": "A"
+      },
+      {
+        "ci_id": "ci-storage-a18",
+        "serial": "TC-91-B",
+        "asset_id": "sim-inv-902",
+        "slot": "B"
+      }
+    ],
+    "conclusion": "Two physical storage controllers that should remain separate.",
+    "observed_match": true
+  },
+  "recovery": {
+    "scope": "Active and degraded production services linked to applications, with a fresh passed backup and a passed restore by 2026-12-02 12:00 UTC.",
+    "method": "Read six raw SQLite tables independently, retain the latest passed events through the cutoff in Python, and compare elapsed days with each service's policy.",
+    "expected": [
+      {
+        "app_name": "Always Monday Pay",
+        "last_passed_backup_utc": "2026-12-02T05:00:00Z",
+        "last_passed_restore_utc": "2026-11-12T06:00:00Z",
+        "days_since_restore": 20.25,
+        "restore_max_age_days": 60,
+        "overdue": false
+      },
+      {
+        "app_name": "Penny Witness",
+        "last_passed_backup_utc": "2026-12-02T05:00:00Z",
+        "last_passed_restore_utc": "2026-09-01T06:00:00Z",
+        "days_since_restore": 92.25,
+        "restore_max_age_days": 60,
+        "overdue": true
+      }
+    ],
+    "observed_match": true
+  }
+}

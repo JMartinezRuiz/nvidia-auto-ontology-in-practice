@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" viewBox="0 0 820 330" role="img">
+<title>What came back after settlement?</title>
+<rect x="0" y="0" width="820.000" height="330" rx="13" fill="#f5f8fc"/>
+<g font-family="system-ui,Segoe UI,sans-serif">
+<text x="29" y="46" font-size="28" font-weight="750" fill="#163047" text-anchor="start">What came back after settlement?</text>
+<text x="30" y="73" font-size="14" font-weight="400" fill="#163047" text-anchor="start">One 100% bar per order · keep USD and EUR separate</text>
+<rect x="30" y="105" width="13.000" height="13" rx="3" fill="#147d72"/>
+<text x="50" y="117" font-size="13" font-weight="600" fill="#163047" text-anchor="start">Returned</text>
+<rect x="147" y="105" width="13.000" height="13" rx="3" fill="#a0b5cc"/>
+<text x="167" y="117" font-size="13" font-weight="600" fill="#163047" text-anchor="start">Not returned</text>
+<text x="30" y="165" font-size="18" font-weight="750" fill="#163047" text-anchor="start">USD</text>
+<text x="30" y="185" font-size="12" font-weight="550" fill="#163047" text-anchor="start">P20261126031737-002811</text>
+<rect x="255" y="153" width="485.000" height="20" rx="3" fill="#a0b5cc"/>
+<rect x="255" y="153" width="323.331" height="20" rx="3" fill="#147d72"/>
+<text x="263" y="167" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start">980.20</text>
+<text x="586.3311342506001" y="167" font-size="13" font-weight="700" fill="#163047" text-anchor="start">490.11</text>
+<text x="255" y="192" font-size="13" font-weight="550" fill="#163047" text-anchor="start">Principal 1,470.31 · 2 prior OPEN close(s) · 2 returns</text>
+<text x="30" y="229" font-size="18" font-weight="750" fill="#163047" text-anchor="start">EUR</text>
+<text x="30" y="249" font-size="12" font-weight="550" fill="#163047" text-anchor="start">P20261126170636-003135</text>
+<rect x="255" y="217" width="485.000" height="20" rx="3" fill="#a0b5cc"/>
+<rect x="255" y="217" width="323.328" height="20" rx="3" fill="#147d72"/>
+<text x="263" y="231" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start">853.32</text>
+<text x="586.3282812499999" y="231" font-size="13" font-weight="700" fill="#163047" text-anchor="start">426.68</text>
+<text x="255" y="256" font-size="13" font-weight="550" fill="#163047" text-anchor="start">Principal 1,280.00 · 1 prior OPEN close(s) · 2 returns</text>
+<text x="30" y="309" font-size="12" font-weight="550" fill="#3f5670" text-anchor="start">Synthetic Payment Lab · reconstructed from verified rows (not a chat screenshot)</text>
+</g></svg>

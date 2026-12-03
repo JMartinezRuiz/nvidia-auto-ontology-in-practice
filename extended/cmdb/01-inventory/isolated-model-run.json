@@ -1,0 +1,40 @@
+{
+  "question": "Using only the synthetic CMDB v5 source, how many service instances are present in the snapshot? Include all environments and states. Return one row with a column named total_services.",
+  "expected": [
+    {
+      "total_services": 42
+    }
+  ],
+  "elapsed_s": 10.77,
+  "passed": true,
+  "rows": [
+    {
+      "total_services": 42
+    }
+  ],
+  "sql": "SELECT COUNT(*) AS total_services FROM ontology_cmdb.services",
+  "response": "Counts every service instance in the synthetic CMDB v5 source, including all environments and states.",
+  "errors": [],
+  "steps": [
+    [
+      "react_sql_agent",
+      "start",
+      0.3
+    ],
+    [
+      "react_sql_agent",
+      "end",
+      10.77
+    ],
+    [
+      "format_and_respond",
+      "start",
+      10.77
+    ],
+    [
+      "format_and_respond",
+      "end",
+      10.77
+    ]
+  ]
+}

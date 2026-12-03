@@ -1,0 +1,5 @@
+synthetic_group,ci_count,confirmed_physical_assets,control,first_valid_run,intermediate_run,clarified_run
+harbor-array-01,2,2,keep separate,keep separate,no row,keep separate
+ledger-array-02,2,1,merge candidate,more evidence,no row,merge candidate
+reserve-array-04,2,1,more evidence,more evidence,no row,more evidence
+shield-array-03,2,1,review reconciliation,review reconciliation,no row,review reconciliation

@@ -1,0 +1,5 @@
+type,direction,payment_count
+pacs.008.001.08,received,292
+pacs.008.001.08,sent,517
+pacs.009.001.08,received,53
+pacs.009.001.08,sent,197

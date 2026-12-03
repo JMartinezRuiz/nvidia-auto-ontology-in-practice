@@ -1,0 +1,43 @@
+service_id,name,environment_id,status,criticality,application_id,application_name
+svc-arc-prd,Historical exports,production,retired,P3,app-arc,Fax Horse
+svc-bgd-prd,Physical access approvals,production,active,P2,app-bgd,Badge Goblin
+svc-bus-dev,Enterprise Integration,development,active,P2,app-bus,Packet Potato Express
+svc-bus-dr,Enterprise Integration,recovery,active,P2,app-bus,Packet Potato Express
+svc-bus-prd,Enterprise Integration,production,active,P2,app-bus,Packet Potato Express
+svc-bus-pre,Enterprise Integration,preproduction,active,P2,app-bus,Packet Potato Express
+svc-cal-prd,Corporate scheduling,production,active,P2,app-cal,Meeting Multiplier
+svc-cus-dev,Customer Portal,development,active,P2,app-cus,Front Desk Deluxe
+svc-cus-dr,Customer Portal,recovery,active,P2,app-cus,Front Desk Deluxe
+svc-cus-prd,Customer Portal,production,active,P2,app-cus,Front Desk Deluxe
+svc-cus-pre,Customer Portal,preproduction,active,P2,app-cus,Front Desk Deluxe
+svc-dim-dr,Batch dependency validation,recovery,active,P3,app-dim,Mirror Mirror DR
+svc-dsk-prd,Employee help desk,production,active,P2,app-dsk,Queue Confetti
+svc-etl-dev,Reporting Warehouse,development,active,P2,app-etl,The Last Spreadsheet
+svc-etl-dr,Reporting Warehouse,recovery,active,P2,app-etl,The Last Spreadsheet
+svc-etl-prd,Reporting Warehouse,production,active,P2,app-etl,The Last Spreadsheet
+svc-etl-pre,Reporting Warehouse,preproduction,active,P2,app-etl,The Last Spreadsheet
+svc-fra-dev,Fraud Screening,development,active,P1,app-fra,Raised Eyebrow
+svc-fra-dr,Fraud Screening,recovery,active,P1,app-fra,Raised Eyebrow
+svc-fra-prd,Fraud Screening,production,active,P1,app-fra,Raised Eyebrow
+svc-fra-pre,Fraud Screening,preproduction,active,P1,app-fra,Raised Eyebrow
+svc-iam-dev,Identity and Access,development,active,P1,app-iam,Velvet Rope
+svc-iam-dr,Identity and Access,recovery,active,P1,app-iam,Velvet Rope
+svc-iam-prd,Identity and Access,production,active,P1,app-iam,Velvet Rope
+svc-iam-pre,Identity and Access,preproduction,active,P1,app-iam,Velvet Rope
+svc-led-dev,General Ledger,development,active,P1,app-led,Penny Witness
+svc-led-dr,General Ledger,recovery,active,P1,app-led,Penny Witness
+svc-led-prd,General Ledger,production,active,P1,app-led,Penny Witness
+svc-led-pre,General Ledger,preproduction,active,P1,app-led,Penny Witness
+svc-lnd-prd,Staff training,production,active,P2,app-lnd,Learning in Circles
+svc-ntf-prd,Notification scheduling,production,active,P2,app-ntf,Oops All Notifications
+svc-pmt-dev,Payment Authorization,development,active,P1,app-pmt,Always Monday Pay
+svc-pmt-dr,Payment Authorization,recovery,active,P1,app-pmt,Always Monday Pay
+svc-pmt-prd,Payment Authorization,production,degraded,P1,app-pmt,Always Monday Pay
+svc-pmt-pre,Payment Authorization,preproduction,active,P1,app-pmt,Always Monday Pay
+svc-prc-prd,Supplier purchase workflow,production,active,P2,app-prc,Procure-a-Saurus
+svc-pyr-prd,Payroll preparation,production,active,P2,app-pyr,Two Tabs Payroll
+svc-rcp-prd,Employee expense claims,production,active,P2,app-rcp,Receipt Goblin
+svc-sec-prd,Credential mediation,production,active,P2,app-sec,Forklift of Secrets
+svc-sign-prd,Document signatures,production,active,P2,app-sign,Sign Here Eventually
+svc-sud-dev,Protected spreadsheet prototype,development,planned,P3,app-sud,Spreadsheet Witness Protection
+svc-xbd-prd,Scheduled management reporting,production,active,P2,app-xbd,Excel Before Dawn

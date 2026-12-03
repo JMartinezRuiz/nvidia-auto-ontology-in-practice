@@ -1,0 +1,2 @@
+usage_on_curated_schema,read_curated_orders,read_original_receipts,read_original_dispatches,read_raw_orders,read_raw_message_versions,change_curated_orders,create_in_curated_schema
+t,t,t,t,f,f,f,f

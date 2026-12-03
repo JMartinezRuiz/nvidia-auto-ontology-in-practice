@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="288" viewBox="0 0 880 288" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title id="t">Four pairs of records that look like duplicates, four different answers</title>
+<desc id="d">Each pair of storage records shares a hostname and network element. harbor-array-01: the two records match two different machines, so keep both. ledger-array-02: both records match the same machine, so they are a merge candidate. reserve-array-04: one record matches a machine and the other has no serial, so more evidence is needed. shield-array-03: both records are the same machine, registered again after a firmware update from 7.9 to 8.1, so the matching rule needs review.</desc>
+<rect width="880" height="288" fill="#ffffff"/>
+<rect x="8.75" y="14.75" width="15.5" height="15.5" rx="3" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/><text x="32" y="27" font-size="12.5" fill="#59636e">a record in the CMDB</text>
+<rect x="184" y="14" width="17" height="17" rx="2" fill="#00897b"/><text x="209" y="27" font-size="12.5" fill="#59636e">a machine in the hardware registry</text>
+<text x="110" y="70" font-size="13.5" fill="#1f2328" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">harbor-array-01</text>
+<path d="M76 109.0L76 157.0" stroke="#59636e" stroke-width="1.5"/>
+<path d="M144 109.0L144 157.0" stroke="#59636e" stroke-width="1.5"/>
+<rect x="63.0" y="83.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="131.0" y="83.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="61.0" y="157.0" width="30" height="30" rx="3" fill="#00897b"/>
+<rect x="129.0" y="157.0" width="30" height="30" rx="3" fill="#00897b"/>
+<text x="110" y="225.0" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">Keep both</text>
+<text x="110" y="247.0" font-size="12.5" fill="#59636e" text-anchor="middle">two serials in two slots:</text>
+<text x="110" y="265.0" font-size="12.5" fill="#59636e" text-anchor="middle">there really are two machines</text>
+<path d="M220 58V294" stroke="#d1d9e0" stroke-width="1"/>
+<text x="330" y="70" font-size="13.5" fill="#1f2328" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">ledger-array-02</text>
+<path d="M296 109.0L330 157.0" stroke="#59636e" stroke-width="1.5"/>
+<path d="M364 109.0L330 157.0" stroke="#59636e" stroke-width="1.5"/>
+<rect x="283.0" y="83.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="351.0" y="83.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="315.0" y="157.0" width="30" height="30" rx="3" fill="#00897b"/>
+<text x="330" y="225.0" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">Merge them</text>
+<text x="330" y="247.0" font-size="12.5" fill="#59636e" text-anchor="middle">both records lead to</text>
+<text x="330" y="265.0" font-size="12.5" fill="#59636e" text-anchor="middle">the same machine</text>
+<path d="M440 58V294" stroke="#d1d9e0" stroke-width="1"/>
+<text x="550" y="70" font-size="13.5" fill="#1f2328" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">reserve-array-04</text>
+<path d="M516 109.0L516 157.0" stroke="#59636e" stroke-width="1.5"/>
+<path d="M584 109.0L584 157.0" stroke="#59636e" stroke-width="1.5"/>
+<rect x="503.0" y="83.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="571.0" y="83.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="501.0" y="157.0" width="30" height="30" rx="3" fill="#00897b"/>
+<rect x="570.0" y="158.0" width="28" height="28" rx="3" fill="#ffffff" stroke="#d9622b" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="584" y="178" font-size="17" fill="#d9622b" font-weight="700" text-anchor="middle">?</text>
+<text x="550" y="225.0" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">Ask for evidence</text>
+<text x="550" y="247.0" font-size="12.5" fill="#59636e" text-anchor="middle">one serial is missing, so</text>
+<text x="550" y="265.0" font-size="12.5" fill="#59636e" text-anchor="middle">nothing proves it either way</text>
+<path d="M660 58V294" stroke="#d1d9e0" stroke-width="1"/>
+<text x="770" y="70" font-size="13.5" fill="#1f2328" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">shield-array-03</text>
+<path d="M736 109.0L770 157.0" stroke="#59636e" stroke-width="1.5"/>
+<path d="M804 109.0L770 157.0" stroke="#59636e" stroke-width="1.5"/>
+<rect x="723.0" y="83.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="791.0" y="83.0" width="26" height="26" rx="4" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="755.0" y="157.0" width="30" height="30" rx="3" fill="#00897b"/>
+<text x="715.0" y="100.5" font-size="12" fill="#59636e" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">fw 7.9</text>
+<text x="825.0" y="100.5" font-size="12" fill="#59636e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">fw 8.1</text>
+<text x="770" y="225.0" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">Fix the matching</text>
+<text x="770" y="247.0" font-size="12.5" fill="#59636e" text-anchor="middle">one machine, registered again</text>
+<text x="770" y="265.0" font-size="12.5" fill="#59636e" text-anchor="middle">after a firmware update</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="252" viewBox="0 0 880 252" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title id="t">Two clocks, the same total, a different payment</title>
+<desc id="d">A two-order test at the edges of the requested week, November 23 to 29, Eastern Time. Order A is taken in at 23:59 on Sunday November 22 and first received at 00:01 on Monday November 23. Order B is taken in at 23:59 on Sunday November 29 and first received at 00:01 on Monday November 30. Dating by order intake, as the generated SQL did, counts order B and leaves out order A. Dating by first receipt, the more exact clock, counts order A and leaves out order B. Both give one payment.</desc>
+<rect width="880" height="252" fill="#ffffff"/>
+<rect x="262" y="58" width="380" height="148" fill="#f3f5f7"/>
+<path d="M262 48V216M642 48V216" stroke="#1f2328" stroke-width="1.25"/>
+<text x="452.0" y="36" font-size="13" fill="#59636e" text-anchor="middle">the week that was asked for</text>
+<text x="262" y="236" font-size="12.5" fill="#59636e" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">Mon Nov 23, 00:00</text>
+<text x="642" y="236" font-size="12.5" fill="#59636e" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">Mon Nov 30, 00:00</text>
+<path d="M316.3 58V206" stroke="#ffffff" stroke-width="2"/>
+<text x="343.42857142857144" y="137" font-size="12" fill="#8c959f" text-anchor="middle">Tue 24</text>
+<path d="M370.6 58V206" stroke="#ffffff" stroke-width="2"/>
+<text x="397.7142857142857" y="137" font-size="12" fill="#8c959f" text-anchor="middle">Wed 25</text>
+<path d="M424.9 58V206" stroke="#ffffff" stroke-width="2"/>
+<text x="452.0" y="137" font-size="12" fill="#8c959f" text-anchor="middle">Thu 26</text>
+<path d="M479.1 58V206" stroke="#ffffff" stroke-width="2"/>
+<text x="506.2857142857143" y="137" font-size="12" fill="#8c959f" text-anchor="middle">Fri 27</text>
+<path d="M533.4 58V206" stroke="#ffffff" stroke-width="2"/>
+<text x="560.5714285714286" y="137" font-size="12" fill="#8c959f" text-anchor="middle">Sat 28</text>
+<path d="M587.7 58V206" stroke="#ffffff" stroke-width="2"/>
+<path d="M236 98L288 168" stroke="#59636e" stroke-width="1" stroke-dasharray="2 4"/>
+<path d="M616 98L668 168" stroke="#59636e" stroke-width="1" stroke-dasharray="2 4"/>
+<circle cx="236" cy="98" r="11.25" fill="#ffffff" stroke="#8c959f" stroke-width="1.5"/><text x="236" y="102.5" font-size="13" fill="#59636e" font-weight="700" text-anchor="middle">A</text>
+<circle cx="616" cy="98" r="12" fill="#d9622b"/><text x="616" y="102.5" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">B</text>
+<circle cx="288" cy="168" r="12" fill="#2462b2"/><text x="288" y="172.5" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">A</text>
+<circle cx="668" cy="168" r="11.25" fill="#ffffff" stroke="#8c959f" stroke-width="1.5"/><text x="668" y="172.5" font-size="13" fill="#59636e" font-weight="700" text-anchor="middle">B</text>
+<text x="236" y="78" font-size="12" fill="#59636e" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">23:59</text>
+<text x="616" y="78" font-size="12" fill="#59636e" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">23:59</text>
+<text x="288" y="198" font-size="12" fill="#59636e" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">00:01</text>
+<text x="668" y="198" font-size="12" fill="#59636e" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">00:01</text>
+<text x="8" y="96" font-size="14.5" fill="#1f2328" font-weight="600">Dated by order intake</text>
+<text x="8" y="115" font-size="13" fill="#59636e">what the generated SQL did</text>
+<text x="8" y="166" font-size="14.5" fill="#1f2328" font-weight="600">Dated by first receipt</text>
+<text x="8" y="185" font-size="13" fill="#59636e">the more exact clock</text>
+<text x="712" y="103" font-size="14.5" fill="#1f2328" font-weight="600">1 payment</text>
+<text x="790" y="103" font-size="14.5" fill="#59636e">· order B</text>
+<text x="712" y="173" font-size="14.5" fill="#1f2328" font-weight="600">1 payment</text>
+<text x="790" y="173" font-size="14.5" fill="#59636e">· order A</text>
+<circle cx="716" cy="31" r="6" fill="#1f2328"/><text x="728" y="36" font-size="12.5" fill="#59636e">counted</text>
+<circle cx="796" cy="31" r="5.25" fill="#ffffff" stroke="#8c959f" stroke-width="1.5"/><text x="808" y="36" font-size="12.5" fill="#59636e">left out</text>
+</svg>

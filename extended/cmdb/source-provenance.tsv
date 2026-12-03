@@ -1,0 +1,29 @@
+file	original_local_source	meaning
+screenshots/cmdb-inventory.png	~/Projects/operational-data-case-studies/assets/cmdb-inventory.png	Mock app inventory; not a model response.
+screenshots/cmdb-analyst-desk.png	~/Projects/operational-data-case-studies/assets/cmdb-analyst-desk.png	Mock app analyst desk; not a model response.
+screenshots/cmdb-services.png	~/Projects/operational-data-case-studies/assets/cmdb-services.png	Mock app service inventory, Case 1 evidence.
+screenshots/cmdb-source-precedence.png	~/Projects/operational-data-case-studies/assets/cmdb-source-precedence.png	Mock app source precedence. Does not show isolated Forge.
+screenshots/cmdb-restore-age.png	~/Projects/operational-data-case-studies/assets/cmdb-restore-age.png	Actual Auto Ontology restore comparison, appendix only.
+screenshots/cmdb-restore-evidence.png	~/Projects/operational-data-case-studies/assets/cmdb-restore-evidence.png	Mock app backup & restore evidence, appendix.
+screenshots/recovery-attempt-1-raw.png	~/Projects/Lab-Workbench/qa-native/linkedin-demo/cmdb-1-raw.png	Actual recovery attempt evidence (appendix); not any of Cases 1–3.
+screenshots/recovery-attempt-1-sql.png	~/Projects/Lab-Workbench/qa-native/linkedin-demo/cmdb-1-sql.png	Actual recovery attempt evidence (appendix); not any of Cases 1–3.
+screenshots/recovery-attempt-2-raw.png	~/Projects/Lab-Workbench/qa-native/linkedin-demo/cmdb-2-raw.png	Actual recovery attempt evidence (appendix); not any of Cases 1–3.
+screenshots/recovery-attempt-2-sql.png	~/Projects/Lab-Workbench/qa-native/linkedin-demo/cmdb-2-sql.png	Actual recovery attempt evidence (appendix); not any of Cases 1–3.
+screenshots/recovery-attempt-3-raw.png	~/Projects/Lab-Workbench/qa-native/linkedin-demo/cmdb-3-raw.png	Actual recovery attempt evidence (appendix); not any of Cases 1–3.
+screenshots/recovery-attempt-3-sql.png	~/Projects/Lab-Workbench/qa-native/linkedin-demo/cmdb-3-sql.png	Actual recovery attempt evidence (appendix); not any of Cases 1–3.
+screenshots/recovery-attempt-3-native-thread.png	~/Projects/Lab-Workbench/qa-native/linkedin-demo/cmdb-3-native-thread.png	Actual recovery attempt evidence (appendix); not any of Cases 1–3.
+01-inventory/isolated-model-run.json	~/Projects/CMDB-Lab/qa/ontology/diagnosis-20261202/isolated/volume.live.json	Actual isolated Auto Ontology baseline run.
+02-reconciliation/omni-live.json	~/Projects/CMDB-Lab/qa/ontology/reconciliation/omni-live.json	Recorded Auto Ontology run; see case notes for failure classification.
+02-reconciliation/omni-refreshed-live.json	~/Projects/CMDB-Lab/qa/ontology/reconciliation/omni-refreshed-live.json	Recorded Auto Ontology run; see case notes for failure classification.
+02-reconciliation/omni-guided-live.json	~/Projects/CMDB-Lab/qa/ontology/reconciliation/omni-guided-live.json	Recorded Auto Ontology run; see case notes for failure classification.
+02-reconciliation/omni-precision-live.json	~/Projects/CMDB-Lab/qa/ontology/reconciliation/omni-precision-live.json	Recorded Auto Ontology run; see case notes for failure classification.
+02-reconciliation/independent-control.sql	~/Projects/CMDB-Lab/qa/ontology/reconciliation/control.sql	Independent control SQL, compatible with SQLite and PostgreSQL search path.
+02-reconciliation/attempt-comparison.csv	~/Projects/operational-data-case-studies/cmdb/reconciliation-comparison.csv	Original attempt comparison from case study.
+03-replacement-control/independent-control.sqlite.sql	/tmp/omni-cmdb-advanced/control.sql	Exact chronology query originally run.
+03-replacement-control/original-run.py	/tmp/omni-cmdb-advanced/run.py	Original in-memory fixture and negative tests; reads local v5 source; writes outputs beside itself.
+03-replacement-control/original-control.csv	/tmp/omni-cmdb-advanced/temporal-identity-control.csv	Original full two-row control export.
+03-replacement-control/case-study-extract.csv	~/Projects/operational-data-case-studies/cmdb/hardware-change-control.csv	Published-case compact extract; all data are synthetic.
+03-replacement-control/original-evidence.md	/tmp/omni-cmdb-advanced/EVIDENCE.md	Original control-only notes.
+appendix-recovery/auto-ontology-attempt-1.json	~/Projects/Lab-Workbench/qa-native/linkedin-demo/cmdb-1.json	Actual native chat response: recovery comparison, not the replacement study.
+appendix-recovery/auto-ontology-attempt-2.json	~/Projects/Lab-Workbench/qa-native/linkedin-demo/cmdb-2.json	Actual native chat response: recovery comparison, not the replacement study.
+appendix-recovery/auto-ontology-attempt-3.json	~/Projects/Lab-Workbench/qa-native/linkedin-demo/cmdb-3.json	Actual native chat response: recovery comparison, not the replacement study.

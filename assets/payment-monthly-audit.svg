@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="316" viewBox="0 0 920 316" role="img" aria-labelledby="title desc">
+<title id="title">November payment activity, audited by network</title>
+<desc id="desc">Full month of November 2026 Eastern Time. Fedwire: 1,972 received, 4,367 sent, 6,339 total. SWIFT: 1,544 received, 3,143 sent, 4,687 total. 11,026 distinct original orders, with zero difference between independently calculated database controls.</desc>
+<rect x="1" y="1" width="918" height="314" rx="18" fill="#f8fafc" stroke="#dce6ee"/>
+<g font-family="system-ui,-apple-system,sans-serif" fill="#142a3f">
+ <text x="32" y="44" font-size="23" font-weight="700">November payment activity, by network</text>
+ <text x="32" y="70" font-size="14" fill="#4b6175">Synthetic replay · Full calendar month · Eastern Time · Distinct original orders</text>
+ <g font-size="14" font-weight="700" fill="#42566b"><text x="32" y="132">Fedwire</text><text x="32" y="198">SWIFT</text></g>
+ <path d="M148 108H303.8V144H148Q142 144 142 138V114Q142 108 148 108Z" fill="#395f9a"/>
+ <path d="M303.8 108H655.8Q661.8 108 661.8 114V138Q661.8 144 655.8 144H303.8Z" fill="#17695d"/>
+ <path d="M148 174H268.6V210H148Q142 210 142 204V180Q142 174 148 174Z" fill="#395f9a"/>
+ <path d="M268.6 174H520.3Q526.3 174 526.3 180V204Q526.3 210 520.3 210H268.6Z" fill="#17695d"/>
+ <g font-size="15" font-weight="700" fill="#fff" text-anchor="middle">
+  <text x="221" y="132">1,972</text><text x="482" y="132">4,367</text>
+  <text x="202" y="198">1,544</text><text x="394" y="198">3,143</text>
+ </g>
+ <g font-size="16" font-weight="700"><text x="681" y="132">6,339 total</text><text x="546" y="198">4,687 total</text></g>
+ <rect x="32" y="237" width="13" height="13" rx="3" fill="#395f9a"/><text x="52" y="249" font-size="13">Received</text>
+ <rect x="130" y="237" width="13" height="13" rx="3" fill="#17695d"/><text x="150" y="249" font-size="13">Sent</text>
+ <path d="M32 263H888" stroke="#d6e1ea"/>
+ <text x="32" y="288" font-size="14" font-weight="700">11,026 orders across both networks</text>
+ <text x="350" y="288" font-size="14" fill="#496175">Zero difference between the two database controls.</text>
+</g>
+</svg>

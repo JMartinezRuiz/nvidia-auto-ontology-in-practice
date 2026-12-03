@@ -1,0 +1,28 @@
+{
+  "case_1": {
+    "order_rows": 1059,
+    "received": 345,
+    "sent": 714,
+    "original_run_seconds": 80.394,
+    "aggregate_groups": 4,
+    "inbound_population_boundary_mismatches": 0,
+    "inbound_clock_day_differences_within_window": 0
+  },
+  "case_2": {
+    "order_rows": 17740,
+    "full_november_orders": 11026,
+    "group_rows": 6,
+    "cross_month_event_vs_intake_order_count": 91,
+    "cross_month_by_direction": {
+      "sent": 91
+    },
+    "original_run_seconds": 104.85
+  },
+  "case_3": {
+    "return_documents": 4,
+    "payment_rows": 2,
+    "matched_model_fields": 14,
+    "original_run_seconds": 163.63
+  },
+  "checks": "Archived model rows, fresh model SQL re-execution and independent raw source aggregates match for all three cases."
+}

@@ -1,0 +1,7 @@
+rail,close_state,auto_ontology_orders,control_orders,auto_ontology_dispatched_orders,control_dispatched_orders,auto_ontology_acknowledged_orders,control_acknowledged_orders,auto_ontology_business_response_orders,control_business_response_orders
+fednow,COMPLETED,13,13,9,9,9,9,9,9
+fednow,OPEN,9,9,3,3,0,0,0,0
+fedwire,COMPLETED,34,34,34,34,34,34,34,34
+fedwire,OPEN,2,2,1,1,0,0,0,0
+swift,COMPLETED,66,66,30,30,30,30,30,30
+swift,OPEN,33,33,32,32,30,30,30,30

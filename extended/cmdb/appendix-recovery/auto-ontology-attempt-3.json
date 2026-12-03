@@ -1,0 +1,25 @@
+{
+  "question": "Which live production app should I follow up with on recovery? Take the December 2, 2026 snapshot at noon UTC. Compare apps with up-to-date successful backups by the number of whole days since their last successful restore test. Flag any app beyond its own restore policy and show the comparison as a bar chart. Include both active and degraded production services, and keep healthy and overdue apps in the comparison. Give the chart just application name and whole days since restore.",
+  "seconds": 44.967,
+  "answer": "Compares live production applications linked to active or degraded services that have an enabled job with a successful backup within the service’s backup age limit and a successful restore test by the noon UTC snapshot. The bar chart should use application name and whole days since the last successful restore; the overdue field flags applications whose restore age exceeds their own policy.",
+  "sql": "WITH eligible_services AS (SELECT s.id AS service_id, a.name AS application_name, p.backup_max_age_hours, p.restore_max_age_days FROM ontology_cmdb.services AS s JOIN ontology_cmdb.service_portfolio_links AS l ON l.service_id = s.id JOIN ontology_cmdb.business_applications AS a ON a.id = l.application_id JOIN ontology_cmdb.recovery_policies AS p ON p.service_id = s.id WHERE s.environment_id = 'production' AND s.status IN ('active', 'degraded')), latest_backup AS (SELECT j.service_id, MAX(e.observed_at) AS backup_at FROM ontology_cmdb.backup_jobs AS j JOIN ontology_cmdb.backup_evidence AS e ON e.job_id = j.id WHERE j.enabled = 1 AND e.activity = 'backup' AND e.status = 'passed' AND e.observed_at <= TIMESTAMPTZ '2026-12-02 12:00:00+00' GROUP BY j.service_id), latest_restore AS (SELECT j.service_id, MAX(e.observed_at) AS restore_at FROM ontology_cmdb.backup_jobs AS j JOIN ontology_cmdb.backup_evidence AS e ON e.job_id = j.id WHERE e.activity = 'restore' AND e.status = 'passed' AND e.observed_at <= TIMESTAMPTZ '2026-12-02 12:00:00+00' GROUP BY j.service_id) SELECT es.application_name, FLOOR(EXTRACT(EPOCH FROM (TIMESTAMPTZ '2026-12-02 12:00:00+00' - lr.restore_at)) / 86400)::integer AS whole_days_since_restore, (TIMESTAMPTZ '2026-12-02 12:00:00+00' - lr.restore_at > es.restore_max_age_days * INTERVAL '1 day') AS overdue FROM eligible_services AS es JOIN latest_backup AS lb ON lb.service_id = es.service_id JOIN latest_restore AS lr ON lr.service_id = es.service_id WHERE TIMESTAMPTZ '2026-12-02 12:00:00+00' - lb.backup_at <= es.backup_max_age_hours * INTERVAL '1 hour' ORDER BY whole_days_since_restore DESC",
+  "rows": [
+    {
+      "application_name": "Penny Witness",
+      "whole_days_since_restore": 92,
+      "overdue": true
+    },
+    {
+      "application_name": "Always Monday Pay",
+      "whole_days_since_restore": 20,
+      "overdue": false
+    }
+  ],
+  "chart": "```chart\n{\"type\": \"bar\", \"title\": \"Whole Days Since Last Successful Restore by Application\", \"x\": {\"key\": \"application_name\", \"label\": \"application_name\"}, \"y\": {\"label\": \"whole_days_since_restore\", \"format\": \"number\"}, \"series\": [{\"key\": \"whole_days_since_restore\", \"label\": \"whole_days_since_restore\", \"color\": \"green\"}], \"data\": [{\"application_name\": \"Always Monday Pay\", \"whole_days_since_restore\": 20}, {\"application_name\": \"Penny Witness\", \"whole_days_since_restore\": 92}]}\n```",
+  "stages": [
+    "react_sql_agent",
+    "format_and_respond"
+  ],
+  "finished": true,
+  "http": 200
+}

@@ -1,0 +1,5 @@
+hostname,ne_code,ci_count,assets,recommendation
+harbor-array-01,SIM-NE-370,2,2,keep separate
+ledger-array-02,SIM-NE-421,2,1,merge candidate
+reserve-array-04,SIM-NE-651,2,1,more evidence
+shield-array-03,SIM-NE-592,2,1,review reconciliation

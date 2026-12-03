@@ -1,0 +1,44 @@
+{
+  "eventTypes": [
+    "step",
+    "step",
+    "sql",
+    "step",
+    "step",
+    "result",
+    "charts"
+  ],
+  "question": "How many SWIFT payments did we receive and send by type, Nov 23–29, 2026? Count each payment once. Give me one row per type and direction with a single count, then chart received vs. sent.",
+  "seconds": 80.394,
+  "answer": "This counts distinct SWIFT payment orders by message type and direction from Nov 23 through Nov 29, 2026. Received payments use the order's Eastern Time received date, and sent payments use the message's Eastern Time first dispatch date; the result is arranged for charting received versus sent by type.",
+  "sql": "WITH payment_types AS (\n    SELECT p.order_id, r.message_type, 'received' AS direction\n    FROM ontology_payments_month.payment_orders AS p\n    JOIN ontology_payments_month.received_original_payment_messages AS r\n      ON r.order_id = p.order_id\n    WHERE r.received_rail = 'swift'\n      AND p.direction = 'IN'\n      AND p.received_date_et >= DATE '2026-11-23'\n      AND p.received_date_et < DATE '2026-11-30'\n    UNION\n    SELECT p.order_id, d.message_type, 'sent' AS direction\n    FROM ontology_payments_month.payment_orders AS p\n    JOIN ontology_payments_month.dispatched_original_payment_messages AS d\n      ON d.order_id = p.order_id\n    WHERE d.dispatched_rail = 'swift'\n      AND p.direction = 'OUT'\n      AND d.first_dispatch_date_et >= DATE '2026-11-23'\n      AND d.first_dispatch_date_et < DATE '2026-11-30'\n)\nSELECT message_type AS type, direction, COUNT(DISTINCT order_id) AS payment_count\nFROM payment_types\nGROUP BY message_type, direction\nORDER BY message_type, direction",
+  "rows": [
+    {
+      "type": "pacs.008.001.08",
+      "direction": "received",
+      "payment_count": 292
+    },
+    {
+      "type": "pacs.008.001.08",
+      "direction": "sent",
+      "payment_count": 517
+    },
+    {
+      "type": "pacs.009.001.08",
+      "direction": "received",
+      "payment_count": 53
+    },
+    {
+      "type": "pacs.009.001.08",
+      "direction": "sent",
+      "payment_count": 197
+    }
+  ],
+  "chart": "```chart\n{\"type\": \"grouped-bar\", \"title\": \"SWIFT Payments Received vs Sent by Type (Nov 23\\u201329, 2026)\", \"x\": {\"key\": \"type\", \"label\": \"type\"}, \"y\": {\"label\": \"payment_count\", \"format\": \"number\"}, \"series\": [{\"key\": \"received\", \"label\": \"received\", \"color\": \"green\"}, {\"key\": \"sent\", \"label\": \"sent\", \"color\": \"blue\"}], \"data\": [{\"type\": \"pacs.008.001.08\", \"received\": 292, \"sent\": 517}, {\"type\": \"pacs.009.001.08\", \"received\": 53, \"sent\": 197}]}\n```",
+  "stages": [
+    "react_sql_agent",
+    "format_and_respond"
+  ],
+  "finished": true,
+  "http": 200
+}

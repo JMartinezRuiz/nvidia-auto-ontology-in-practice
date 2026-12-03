@@ -1,0 +1,20 @@
+{
+  "question": "We’re taking backups, but can we actually restore? As of noon UTC on December 2, 2026, look at live production apps with a successful backup still within policy. For each one, how many whole days has it been since its last successful restore test, and which are overdue under their own policy? Show me a bar chart by application.",
+  "seconds": 33.859,
+  "answer": "This returns one row per live production application with an enabled backup job and a passed backup observed within that service’s backup age policy as of noon UTC on December 2, 2026. The days value is the whole elapsed days since its most recent passed restore test by that cutoff; overdue is true when no passed restore test exists or the last one exceeds the service’s restore age limit. Use application as the chart category and whole_days_since_last_successful_restore as the bar value.",
+  "sql": "WITH eligible AS (SELECT ba.name AS application, rp.restore_max_age_days, MAX(be.observed_at) FILTER (WHERE be.activity = 'restore' AND be.status = 'passed') AS last_successful_restore FROM ontology_cmdb.service_portfolio_links spl JOIN ontology_cmdb.business_applications ba ON ba.id = spl.application_id JOIN ontology_cmdb.services s ON s.id = spl.service_id JOIN ontology_cmdb.backup_jobs bj ON bj.service_id = s.id JOIN ontology_cmdb.recovery_policies rp ON rp.service_id = s.id JOIN ontology_cmdb.backup_evidence be ON be.job_id = bj.id WHERE s.environment_id = 'production' AND s.status = 'active' AND bj.enabled = 1 AND EXISTS (SELECT 1 FROM ontology_cmdb.backup_evidence backup WHERE backup.job_id = bj.id AND backup.activity = 'backup' AND backup.status = 'passed' AND backup.observed_at <= TIMESTAMPTZ '2026-12-02 12:00:00+00' AND backup.observed_at >= TIMESTAMPTZ '2026-12-02 12:00:00+00' - rp.backup_max_age_hours * INTERVAL '1 hour') GROUP BY ba.name, rp.restore_max_age_days) SELECT application, FLOOR(EXTRACT(EPOCH FROM (TIMESTAMPTZ '2026-12-02 12:00:00+00' - last_successful_restore)) / 86400)::integer AS whole_days_since_last_successful_restore, (last_successful_restore IS NULL OR last_successful_restore < TIMESTAMPTZ '2026-12-02 12:00:00+00' - restore_max_age_days * INTERVAL '1 day') AS overdue FROM eligible ORDER BY application",
+  "rows": [
+    {
+      "application": "Penny Witness",
+      "whole_days_since_last_successful_restore": 92,
+      "overdue": true
+    }
+  ],
+  "chart": "```chart\n{\"title\": \"Days Since Last Successful Restore by Application\", \"subtitle\": \"application: Penny Witness\", \"kpis\": [{\"label\": \"whole_days_since_last_successful_restore\", \"value\": \"92\"}, {\"label\": \"overdue\", \"value\": \"1\"}]}\n```",
+  "stages": [
+    "react_sql_agent",
+    "format_and_respond"
+  ],
+  "finished": true,
+  "http": 200
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="272" viewBox="0 0 880 272" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title id="t">A question goes in, SQL and rows come out</title>
+<desc id="d">Example from the study. The question, how many service instances are in the snapshot, becomes the query SELECT COUNT(*) AS total_services FROM ontology_cmdb.services, written from a catalog the agent built by reading the tables, and the database answers 42. The agent was given table and column names, sample rows, short descriptions and a few business definitions. It was not given the data dictionary, example queries or the expected answers.</desc>
+<rect width="880" height="272" fill="#ffffff"/>
+<text x="8" y="30" font-size="13" fill="#59636e">You ask</text>
+<text x="8" y="72" font-size="23" fill="#1f2328" font-weight="600">How many service</text>
+<text x="8" y="102" font-size="23" fill="#1f2328" font-weight="600">instances are in</text>
+<text x="8" y="132" font-size="23" fill="#1f2328" font-weight="600">the snapshot?</text>
+<path d="M246 94H296" stroke="#59636e" stroke-width="1.5" fill="none"/><path d="M289 89L296 94L289 99" stroke="#59636e" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="322" y="30" font-size="13" fill="#59636e">It writes the SQL</text>
+<text x="322" y="72" font-size="15" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace"><tspan fill="#2462b2" font-weight="600">SELECT</tspan> COUNT(*) <tspan fill="#2462b2" font-weight="600">AS</tspan> total_services</text>
+<text x="322" y="98" font-size="15" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace"><tspan fill="#2462b2" font-weight="600">FROM</tspan> ontology_cmdb.services</text>
+<text x="322" y="132" font-size="13" fill="#59636e">using a catalog it built on its own</text>
+<text x="322" y="150" font-size="13" fill="#59636e">by reading the tables</text>
+<path d="M648 94H698" stroke="#59636e" stroke-width="1.5" fill="none"/><path d="M691 89L698 94L691 99" stroke="#59636e" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="724" y="30" font-size="13" fill="#59636e">The database answers</text>
+<text x="722" y="110" font-size="64" fill="#1f2328" font-weight="700">42</text>
+<text x="724" y="138" font-size="13" fill="#59636e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">total_services</text>
+<path d="M8 186H872" stroke="#d1d9e0" stroke-width="1"/>
+<text x="8" y="220" font-size="13" fill="#59636e">What it was given</text>
+<text x="150" y="220" font-size="14" fill="#1f2328">table and column names&#160;&#160;·&#160;&#160;sample rows&#160;&#160;·&#160;&#160;short descriptions&#160;&#160;·&#160;&#160;a few business definitions</text>
+<text x="8" y="250" font-size="13" fill="#59636e">What it was not</text>
+<text x="150" y="250" font-size="14" fill="#59636e"><tspan text-decoration="line-through">the data dictionary</tspan>&#160;&#160;·&#160;&#160;<tspan text-decoration="line-through">example queries</tspan>&#160;&#160;·&#160;&#160;<tspan text-decoration="line-through">the expected answers</tspan></text>
+</svg>

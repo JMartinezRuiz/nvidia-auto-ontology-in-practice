@@ -1,0 +1,9 @@
+id,name,class_id,environment_id,status,service_id,criticality
+ci-storage-a17,Storage Controller A17,store,production,active,svc-pmt-prd,P2
+ci-storage-a18,Storage Controller A18,store,production,active,svc-pmt-prd,P2
+ci-storage-b21,Storage Controller B21,store,production,active,svc-led-prd,P2
+ci-storage-b22,Storage Controller B22,store,production,active,svc-led-prd,P2
+ci-storage-c36,Storage Controller C36,store,production,active,svc-fra-prd,P2
+ci-storage-c37,Storage Controller C37,store,production,active,svc-fra-prd,P2
+ci-storage-d58,Storage Controller D58,store,production,active,svc-pmt-prd,P2
+ci-storage-d59,Storage Controller D59,store,production,active,svc-pmt-prd,P2

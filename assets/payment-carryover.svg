@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="252" viewBox="0 0 900 252" role="img" aria-labelledby="title desc">
+<title id="title">What happened to the 44 orders still open at the November 30 close?</title>
+<desc id="desc">Of 157 carry-in orders, 113 completed and 44 stayed open. The 44 open orders comprise 8 with no dispatch, 6 dispatched without a technical acknowledgement or first business response, and 30 with both. The SWIFT business response for those 30 was Accepted, not proof of settlement.</desc>
+<defs><clipPath id="bar"><rect x="30" y="94" width="840" height="29" rx="6"/></clipPath></defs>
+<rect x="1" y="1" width="898" height="250" rx="16" fill="#f5f8fc" stroke="#d9e3ee"/>
+<g font-family="system-ui,-apple-system,sans-serif" fill="#162c43">
+ <text x="30" y="41" font-size="22" font-weight="700">44 orders were still open at the November 30 close</text>
+ <text x="30" y="68" font-size="15" fill="#425d76">157 carried in · 113 completed · 44 remained open</text>
+ <g clip-path="url(#bar)"><rect x="30" y="94" width="153" height="29" fill="#496984"/><rect x="183" y="94" width="114" height="29" fill="#ae6426"/><rect x="297" y="94" width="573" height="29" fill="#176558"/></g>
+ <g font-size="29" font-weight="700"><text x="30" y="164" fill="#36566f">8</text><text x="307" y="164" fill="#995322">6</text><text x="587" y="164" fill="#176558">30</text></g>
+ <g font-size="16" font-weight="650"><text x="30" y="188">No matching dispatch</text><text x="307" y="188">Dispatched, no response</text><text x="587" y="188">ACK + business response</text></g>
+ <g font-size="13" fill="#425d76"><text x="30" y="212">Start with the router queue.</text><text x="307" y="212">Check the network hand-off.</text><text x="587" y="212">SWIFT Accepted is not settlement.</text></g>
+</g>
+</svg>

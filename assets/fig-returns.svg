@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="310" viewBox="0 0 880 310" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title id="t">Returns counted once, or counted twice</title>
+<desc id="d">The synthetic USD order was still open at the closes of November 25 and 26, was sent on November 27 at 14:00:04 UTC, had settlement reported at 14:00:08 and received two returns of 490.10 at 14:04:34 and 14:22:51. Adding the returns up first, as the generated SQL did, gives 980.20 returned out of a principal of 1,470.31, with 490.11 not returned. Joining the two returns to the two closes produces four rows and a sum of 1,960.40, more than the principal.</desc>
+<rect width="880" height="310" fill="#ffffff"/>
+<path d="M70 62H810" stroke="#1f2328" stroke-width="1.5"/>
+<circle cx="70" cy="62" r="6.25" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="70" y="42" font-size="12" fill="#59636e" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">Nov 25</text>
+<text x="70" y="89" font-size="13" fill="#1f2328" text-anchor="middle">still open at close</text>
+<circle cx="212" cy="62" r="6.25" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="212" y="42" font-size="12" fill="#59636e" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">Nov 26</text>
+<text x="212" y="89" font-size="13" fill="#1f2328" text-anchor="middle">still open at close</text>
+<circle cx="372" cy="62" r="6" fill="#1f2328"/>
+<text x="372" y="42" font-size="12" fill="#59636e" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">Nov 27 14:00:04</text>
+<text x="372" y="89" font-size="13" fill="#1f2328" text-anchor="middle">sent</text>
+<circle cx="520" cy="62" r="6" fill="#1f2328"/>
+<text x="520" y="42" font-size="12" fill="#59636e" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">14:00:08</text>
+<text x="520" y="89" font-size="13" fill="#1f2328" text-anchor="middle">settlement reported</text>
+<circle cx="668" cy="62" r="8" fill="#2462b2"/>
+<text x="668" y="42" font-size="12" fill="#59636e" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">14:04:34</text>
+<text x="668" y="89" font-size="13" fill="#1f2328" font-weight="600" text-anchor="middle">returned 490.10</text>
+<circle cx="810" cy="62" r="8" fill="#2462b2"/>
+<text x="810" y="42" font-size="12" fill="#59636e" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">14:22:51</text>
+<text x="810" y="89" font-size="13" fill="#1f2328" font-weight="600" text-anchor="middle">returned 490.10</text>
+<path d="M8 122H872" stroke="#d1d9e0" stroke-width="1"/>
+<path d="M640.0 154V290" stroke="#1f2328" stroke-width="1.25" stroke-dasharray="4 4"/>
+<text x="640.0026525198939" y="146" font-size="12.5" fill="#59636e" text-anchor="middle">the principal, USD 1,470.31</text>
+<text x="8" y="189" font-size="14.5" fill="#1f2328" font-weight="600">Returns added up first</text>
+<text x="8" y="208" font-size="13" fill="#59636e">what the generated SQL did</text>
+<rect x="250" y="176" width="128" height="30" fill="#2462b2"/>
+<text x="314.0" y="196" font-size="12.5" fill="#ffffff" font-weight="600" text-anchor="middle">490.10</text>
+<rect x="380" y="176" width="128" height="30" fill="#2462b2"/>
+<text x="444.0" y="196" font-size="12.5" fill="#ffffff" font-weight="600" text-anchor="middle">490.10</text>
+<rect x="510.5" y="176.5" width="129.0" height="29" fill="#ffffff" stroke="#8c959f" stroke-width="1"/>
+<text x="575.001326259947" y="196" font-size="12.5" fill="#59636e" text-anchor="middle">not returned</text>
+<text x="656.0026525198939" y="196" font-size="14.5" fill="#1f2328" font-weight="600">980.20 returned</text>
+<text x="8" y="261" font-size="14.5" fill="#1f2328" font-weight="600">Returns joined to closes</text>
+<text x="8" y="280" font-size="13" fill="#59636e">2 returns × 2 closes = 4 rows</text>
+<rect x="250" y="248" width="128" height="30" fill="#d9622b"/>
+<text x="314.0" y="268" font-size="12.5" fill="#ffffff" font-weight="600" text-anchor="middle">490.10</text>
+<rect x="380" y="248" width="128" height="30" fill="#d9622b"/>
+<text x="444.0" y="268" font-size="12.5" fill="#ffffff" font-weight="600" text-anchor="middle">490.10</text>
+<rect x="510" y="248" width="128" height="30" fill="#d9622b"/>
+<text x="574.0" y="268" font-size="12.5" fill="#ffffff" font-weight="600" text-anchor="middle">490.10</text>
+<rect x="640" y="248" width="128" height="30" fill="#d9622b"/>
+<text x="704.0" y="268" font-size="12.5" fill="#ffffff" font-weight="600" text-anchor="middle">490.10</text>
+<text x="782" y="268" font-size="14.5" fill="#1f2328" font-weight="600">1,960.40</text>
+<text x="782" y="286" font-size="12.5" fill="#59636e">more than</text>
+<text x="782" y="302" font-size="12.5" fill="#59636e">was ever sent</text>
+</svg>

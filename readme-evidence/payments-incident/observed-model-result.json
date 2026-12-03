@@ -1,0 +1,22 @@
+{
+  "question": "Use only the ontology_payments_month catalog. During the November 30, 2026 simulated Swift incident, analyze only the observable November 30 Eastern Time window: recorded dispatches with a TRANSPORT NO_ACK event on the same dispatch key from 09:05 inclusive to 09:25 exclusive America/New_York. Do not claim to use the incident register. For those Swift orders, group by currency and count unique affected orders, distinct recorded Swift dispatch keys for those orders over the whole replay, distinct orders whose affected dispatch later received a BUSINESS SETTLEMENT_REPORTED response without any technical ACK ever for that dispatch, and distinct deliberately suppressed DUPLICATE intake attempts linked to those affected orders. Count dispatch legs and intake attempts independently, so a duplicate intake never means a repeat network payment. Return exactly currency, affected_orders, swift_dispatches, settled_without_ack, suppressed_duplicates in English with the structured SQL result.",
+  "wall_seconds": 118.51,
+  "response": "Using only ontology_payments_month, this selects recorded Swift dispatches with a same-key TRANSPORT NO_ACK response from 09:05 inclusive to 09:25 exclusive Eastern Time on November 30, 2026. It groups by currency and separately counts affected orders, all recorded Swift dispatch keys for those orders over the replay, orders with a later BUSINESS SETTLEMENT_REPORTED response and no TRANSPORT ACK ever on the affected dispatch, and linked DUPLICATE intake attempts; it does not use the incident register.",
+  "model_rows": [
+    {
+      "currency": "EUR",
+      "affected_orders": 3,
+      "swift_dispatches": 3,
+      "settled_without_ack": 3,
+      "suppressed_duplicates": 0
+    },
+    {
+      "currency": "USD",
+      "affected_orders": 2,
+      "swift_dispatches": 2,
+      "settled_without_ack": 2,
+      "suppressed_duplicates": 0
+    }
+  ],
+  "verified_against_independent_control": true
+}

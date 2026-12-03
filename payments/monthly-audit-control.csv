@@ -1,0 +1,7 @@
+month,start_inclusive,end_inclusive,coverage,rail,received,sent,total,reader_vs_raw_delta
+2026-10,2026-10-19,2026-10-31,Partial,fedwire,1125,2171,3296,0
+2026-10,2026-10-19,2026-10-31,Partial,swift,742,1562,2304,0
+2026-11,2026-11-01,2026-11-30,Full,fedwire,1972,4367,6339,0
+2026-11,2026-11-01,2026-11-30,Full,swift,1544,3143,4687,0
+2026-12,2026-12-01,2026-12-02,Partial,fedwire,226,456,682,0
+2026-12,2026-12-01,2026-12-02,Partial,swift,140,292,432,0

@@ -1,0 +1,3 @@
+hostname,ne_code,slot,before_at,after_at,old_serial,new_serial,old_firmware,new_firmware,old_identity,new_identity,new_method,change_ref,effective_at,old_state,new_state,disposition
+forge-array-05,SIM-NE-688,A,2026-12-01T21:00:00Z,2026-12-02T08:35:00Z,TC-95-OLD,TC-95-NEW,8.1,8.1,RID-F91,RID-F92,serial,SIM-CHG-232,2026-12-02T08:15:00Z,retired,in_service,verified replacement; keep distinct asset history
+shield-array-03,SIM-NE-592,A,2026-12-01T09:00:00Z,2026-12-02T09:00:00Z,TC-93-A,TC-93-A,7.9,8.1,RID-C36,RID-C37,hostname_fallback,,,,,same hardware; review identity split

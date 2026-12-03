@@ -1,0 +1,8 @@
+environment_id,status,instances
+development,active,7
+development,planned,1
+preproduction,active,7
+production,active,17
+production,degraded,1
+production,retired,1
+recovery,active,8

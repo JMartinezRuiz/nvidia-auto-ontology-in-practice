@@ -1,0 +1,3 @@
+PASS: 42 rows and environment/status breakdown, from scoped CSVs
+PASS: four duplicate-looking group dispositions, from scoped CSVs
+PASS: both temporal classifications and three negative controls, from scoped CSVs

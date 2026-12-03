@@ -1,0 +1,6 @@
+asset_id,manufacturer,serial_number,ne_code,component_slot,service_id,lifecycle_state,recorded_at
+sim-inv-901,Tin Can Storage,TC-91-A,SIM-NE-370,A,svc-pmt-prd,in_service,2026-11-30T18:00:00Z
+sim-inv-902,Tin Can Storage,TC-91-B,SIM-NE-370,B,svc-pmt-prd,in_service,2026-11-30T18:00:00Z
+sim-inv-903,Tin Can Storage,TC-92-A,SIM-NE-421,A,svc-led-prd,in_service,2026-11-30T18:00:00Z
+sim-inv-904,Tin Can Storage,TC-93-A,SIM-NE-592,A,svc-fra-prd,in_service,2026-11-30T18:00:00Z
+sim-inv-905,Tin Can Storage,TC-94-A,SIM-NE-651,A,svc-pmt-prd,in_service,2026-11-30T18:00:00Z

@@ -1,0 +1,41 @@
+{
+  "question": "Are the two CMDB records named harbor-array-01 really duplicates? For each record, follow the source evidence used when it was published, then match that serial and manufacturer to the physical inventory. Do not match the records by hostname. Show one row per CMDB record with its serial and asset ID, as of noon UTC on December 2, 2026.",
+  "rows": [
+    {
+      "ci_id": "ci-storage-a17",
+      "serial": "TC-91-A",
+      "asset_id": "sim-inv-901"
+    },
+    {
+      "ci_id": "ci-storage-a18",
+      "serial": "TC-91-B",
+      "asset_id": "sim-inv-902"
+    }
+  ],
+  "response": "For each published CMDB record named harbor-array-01, this follows its selected reconciliation event to the source observation, then matches that observation\u2019s serial and manufacturer to the physical asset registry. The results include records and inventory evidence available by noon UTC on December 2, 2026.",
+  "sql": "SELECT image.ci_id, observation.reported_serial AS serial, asset.asset_id FROM ontology_cmdb.published_ci_images AS image JOIN ontology_cmdb.ci_reconciliation_events AS event ON image.selected_event_id = event.event_id JOIN ontology_cmdb.source_asset_observations AS observation ON event.observation_id = observation.observation_id JOIN ontology_cmdb.physical_asset_registry AS asset ON observation.reported_serial = asset.serial_number AND observation.reported_manufacturer = asset.manufacturer WHERE image.reported_hostname = 'harbor-array-01' AND image.published_at <= '2026-12-02T12:00:00Z' AND event.decided_at <= image.published_at AND observation.captured_at <= image.published_at AND asset.recorded_at <= '2026-12-02T12:00:00Z'",
+  "seconds": 30.5,
+  "errors": [],
+  "timeline": [
+    [
+      "react_sql_agent",
+      "start",
+      0.3
+    ],
+    [
+      "react_sql_agent",
+      "end",
+      30.5
+    ],
+    [
+      "format_and_respond",
+      "start",
+      30.5
+    ],
+    [
+      "format_and_respond",
+      "end",
+      30.5
+    ]
+  ]
+}

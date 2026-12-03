@@ -1,0 +1,80 @@
+{
+  "question": "Reconcile monthly SWIFT and Fedwire payment activity in this synthetic replay, from October 19 through December 2, 2026 inclusive, using America/New_York dates. Use the earliest original network receipt for inbound orders and the first actual network dispatch for outbound orders. Count distinct payment orders, not retries, acknowledgments, status messages or returns. For every calendar month and rail, return the columns month (YYYY-MM), rail, received, sent, total. Include October and December but label them as partial months in the narrative, with November the full month. Do not add subtotal rows to the SQL output.",
+  "wall_seconds": 104.85,
+  "column_order": [
+    "month",
+    "rail",
+    "received",
+    "sent",
+    "total"
+  ],
+  "model_rows": [
+    {
+      "month": "2026-10",
+      "rail": "fedwire",
+      "received": 1125,
+      "sent": 2171,
+      "total": 3296
+    },
+    {
+      "month": "2026-10",
+      "rail": "swift",
+      "received": 742,
+      "sent": 1562,
+      "total": 2304
+    },
+    {
+      "month": "2026-11",
+      "rail": "fedwire",
+      "received": 1972,
+      "sent": 4367,
+      "total": 6339
+    },
+    {
+      "month": "2026-11",
+      "rail": "swift",
+      "received": 1544,
+      "sent": 3143,
+      "total": 4687
+    },
+    {
+      "month": "2026-12",
+      "rail": "fedwire",
+      "received": 226,
+      "sent": 456,
+      "total": 682
+    },
+    {
+      "month": "2026-12",
+      "rail": "swift",
+      "received": 140,
+      "sent": 292,
+      "total": 432
+    }
+  ],
+  "matches_control": true,
+  "steps": [
+    {
+      "type": "step",
+      "label": "Connecting"
+    },
+    {
+      "type": "step",
+      "label": "Preparing query"
+    },
+    {
+      "type": "step",
+      "label": "Running SQL"
+    },
+    {
+      "type": "result"
+    },
+    {
+      "type": "charts"
+    },
+    {
+      "type": "done",
+      "stopped": false
+    }
+  ]
+}

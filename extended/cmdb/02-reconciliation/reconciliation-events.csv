@@ -1,0 +1,10 @@
+event_id,observation_id,ci_id,reconciliation_identity,decided_at,decision,method
+rv-q71,q71,ci-storage-a17,RID-A17,2026-12-01T09:05:00Z,created,serial
+rv-q72,q72,ci-storage-a18,RID-A18,2026-12-01T09:05:00Z,created,serial
+rv-q73,q73,ci-storage-b21,RID-B21,2026-12-01T09:05:00Z,created,serial
+rv-q74,q74,ci-storage-b22,RID-B22,2026-12-01T09:05:00Z,created,serial
+rv-q77,q77,ci-storage-d58,RID-D58,2026-12-01T09:05:00Z,created,serial
+rv-q78,q78,ci-storage-d59,RID-D59,2026-12-02T09:05:00Z,created,hostname_fallback
+rv-q79,q79,,,2026-12-02T09:05:00Z,unresolved,none
+rv-q75,q75,ci-storage-c36,RID-C36,2026-12-01T09:05:00Z,created,serial
+rv-q76,q76,ci-storage-c37,RID-C37,2026-12-02T09:05:00Z,created,hostname_fallback

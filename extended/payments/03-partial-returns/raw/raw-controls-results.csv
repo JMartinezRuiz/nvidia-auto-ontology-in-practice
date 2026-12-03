@@ -1,0 +1,10 @@
+rail,close_state,orders,dispatched_orders,acknowledged_orders,business_response_orders
+fednow,COMPLETED,13,9,9,9
+fednow,OPEN,9,3,0,0
+fedwire,COMPLETED,34,34,34,34
+fedwire,OPEN,2,1,0,0
+swift,COMPLETED,66,30,30,30
+swift,OPEN,33,32,30,30
+icn,rail,currency,open_closings,return_documents,returned_minor_units,principal_minor_units
+P20261126031737-002811,swift,USD,2,2,98020,147031
+P20261126170636-003135,swift,EUR,1,2,85332,128000

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="429" viewBox="0 0 900 429" role="img" aria-labelledby="title"><title id="title">Same slot, different physical history</title>
+<g font-family="system-ui,-apple-system,sans-serif">
+<rect x="0" y="0" width="900" height="429" rx="16" fill="#f4f7f9" stroke="none"/>
+<text x="35" y="48" font-size="31" font-weight="700" fill="#172e40" text-anchor="start">Same slot, different physical history</text>
+<text x="36" y="76" font-size="15" font-weight="400" fill="#40576a" text-anchor="start">Sequence view, not to scale. Deterministic isolated control only; no model run.</text>
+<rect x="34" y="111" width="832" height="126" rx="7" fill="#fff" stroke="#d7e4e8"/>
+<text x="51" y="139" font-size="19" font-weight="750" fill="#172e40" text-anchor="start">Forge</text>
+<text x="51" y="165" font-size="13" font-weight="550" fill="#172e40" text-anchor="start">SIM-NE-688 · slot A</text>
+<text x="245" y="141" font-size="11" font-weight="750" fill="#172e40" text-anchor="start">EARLIER CAPTURE</text>
+<text x="245" y="165" font-size="15" font-weight="700" fill="#172e40" text-anchor="start">TC-95-OLD / RID-F91</text>
+<text x="245" y="186" font-size="12" font-weight="400" fill="#172e40" text-anchor="start">2026-12-01 21:00:00 UTC</text>
+<text x="442" y="141" font-size="11" font-weight="750" fill="#172e40" text-anchor="start">CHANGE RECORD</text>
+<text x="442" y="165" font-size="15" font-weight="700" fill="#172e40" text-anchor="start">SIM-CHG-232 completed</text>
+<text x="442" y="186" font-size="12" font-weight="400" fill="#172e40" text-anchor="start">Old retired / new in service</text>
+<text x="663" y="141" font-size="11" font-weight="750" fill="#172e40" text-anchor="start">LATER CAPTURE</text>
+<text x="663" y="165" font-size="15" font-weight="700" fill="#172e40" text-anchor="start">TC-95-NEW / RID-F92</text>
+<text x="663" y="186" font-size="12" font-weight="400" fill="#172e40" text-anchor="start">2026-12-02 08:35:00 UTC</text>
+<text x="245" y="215" font-size="14" font-weight="750" fill="#0e665c" text-anchor="start">Verified replacement; keep distinct asset history</text>
+<rect x="34" y="249" width="832" height="126" rx="7" fill="#fff" stroke="#d7e4e8"/>
+<text x="51" y="277" font-size="19" font-weight="750" fill="#172e40" text-anchor="start">Shield</text>
+<text x="51" y="303" font-size="13" font-weight="550" fill="#172e40" text-anchor="start">SIM-NE-592 · slot A</text>
+<text x="245" y="279" font-size="11" font-weight="750" fill="#172e40" text-anchor="start">EARLIER CAPTURE</text>
+<text x="245" y="303" font-size="15" font-weight="700" fill="#172e40" text-anchor="start">TC-93-A / RID-C36</text>
+<text x="245" y="324" font-size="12" font-weight="400" fill="#172e40" text-anchor="start">2026-12-01 09:00:00 UTC</text>
+<text x="442" y="279" font-size="11" font-weight="750" fill="#172e40" text-anchor="start">CHANGE RECORD</text>
+<text x="442" y="303" font-size="15" font-weight="700" fill="#172e40" text-anchor="start">No hardware change</text>
+<text x="442" y="324" font-size="12" font-weight="400" fill="#172e40" text-anchor="start">Same physical asset</text>
+<text x="663" y="279" font-size="11" font-weight="750" fill="#172e40" text-anchor="start">LATER CAPTURE</text>
+<text x="663" y="303" font-size="15" font-weight="700" fill="#172e40" text-anchor="start">TC-93-A / RID-C37</text>
+<text x="663" y="324" font-size="12" font-weight="400" fill="#172e40" text-anchor="start">2026-12-02 09:00:00 UTC</text>
+<text x="245" y="353" font-size="14" font-weight="750" fill="#0e665c" text-anchor="start">Same hardware; review identity split</text>
+</g></svg>

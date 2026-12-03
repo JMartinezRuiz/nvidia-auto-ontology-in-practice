@@ -1,0 +1,10 @@
+observation_id,source_id,source_record_key,captured_at,reported_hostname,reported_manufacturer,reported_serial,reported_firmware
+q71,discover,scan-041,2026-12-01T09:00:00Z,harbor-array-01,Tin Can Storage,TC-91-A,8.2
+q72,discover,scan-042,2026-12-01T09:00:00Z,harbor-array-01,Tin Can Storage,TC-91-B,8.2
+q73,discover,scan-088,2026-12-01T09:00:00Z,ledger-array-02,Tin Can Storage,TC-92-A,8.0
+q74,inventory,inv-903,2026-12-01T09:00:00Z,ledger-array-02,Tin Can Storage,TC-92-A,8.0
+q77,discover,scan-107,2026-12-01T09:00:00Z,reserve-array-04,Tin Can Storage,TC-94-A,8.4
+q78,discover,scan-108,2026-12-02T09:00:00Z,reserve-array-04,Tin Can Storage,,8.4
+q79,discover,scan-109,2026-12-02T09:00:00Z,reserve-array-04,Tin Can Storage,,
+q75,discover,scan-094,2026-12-01T09:00:00Z,shield-array-03,Tin Can Storage,TC-93-A,7.9
+q76,discover,scan-094,2026-12-02T09:00:00Z,shield-array-03,Tin Can Storage,TC-93-A,8.1

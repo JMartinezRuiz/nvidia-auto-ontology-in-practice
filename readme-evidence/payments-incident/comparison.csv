@@ -1,0 +1,3 @@
+currency,affected_orders_model,affected_orders_control,swift_dispatches_model,swift_dispatches_control,settled_without_ack_model,settled_without_ack_control,suppressed_duplicates_model,suppressed_duplicates_control
+EUR,3,3,3,3,3,3,0,0
+USD,2,2,2,2,2,2,0,0

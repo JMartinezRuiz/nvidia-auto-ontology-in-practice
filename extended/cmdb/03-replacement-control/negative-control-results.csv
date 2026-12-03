@@ -1,0 +1,4 @@
+test,mutation_in_memory,forge_disposition,shield_disposition
+planned_change,UPDATE equipment_changes SET status='planned',insufficient evidence; investigate,same hardware; review identity split
+out_of_window,UPDATE equipment_changes SET effective_at='2026-12-02T09:00:00Z',insufficient evidence; investigate,same hardware; review identity split
+missing_retirement,DELETE FROM asset_lifecycle_events WHERE to_state='retired',insufficient evidence; investigate,same hardware; review identity split

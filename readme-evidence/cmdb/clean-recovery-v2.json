@@ -1,0 +1,41 @@
+{
+  "question": "For active or degraded production apps, compare the days since their last successful restore test and flag which apps are overdue. Only include apps with fresh successful backups and a recorded successful restore. Use evidence through noon UTC on December 2, 2026. Show app name, days since restore, and overdue status.",
+  "rows": [
+    {
+      "app_name": "Always Monday Pay",
+      "days_since_restore": 20.25,
+      "overdue": false
+    },
+    {
+      "app_name": "Penny Witness",
+      "days_since_restore": 92.25,
+      "overdue": true
+    }
+  ],
+  "response": "This returns production applications whose service is active or degraded, has a passed backup within its recovery policy\u2019s backup age limit, and has a recorded passed restore by noon UTC on December 2, 2026. Days since restore is calculated as elapsed days, and overdue is true when that age exceeds the service\u2019s restore age limit.",
+  "sql": "WITH cutoff AS (SELECT TIMESTAMPTZ '2026-12-02 12:00:00+00' AS as_of), eligible_services AS (SELECT s.id AS service_id, ba.name AS app_name, rp.backup_max_age_hours, rp.restore_max_age_days FROM ontology_cmdb.business_applications AS ba JOIN ontology_cmdb.service_portfolio_links AS spl ON spl.application_id = ba.id JOIN ontology_cmdb.services AS s ON s.id = spl.service_id JOIN ontology_cmdb.recovery_policies AS rp ON rp.service_id = s.id WHERE s.environment_id = 'production' AND s.status IN ('active', 'degraded')), evidence AS (SELECT bj.service_id, MAX(be.observed_at) FILTER (WHERE be.activity = 'backup' AND be.status = 'passed' AND be.observed_at <= cutoff.as_of AND be.observed_at >= cutoff.as_of - (es.backup_max_age_hours * INTERVAL '1 hour')) AS fresh_backup_at, MAX(be.observed_at) FILTER (WHERE be.activity = 'restore' AND be.status = 'passed' AND be.observed_at <= cutoff.as_of) AS last_restore_at FROM eligible_services AS es JOIN ontology_cmdb.backup_jobs AS bj ON bj.service_id = es.service_id AND bj.enabled = 1 JOIN ontology_cmdb.backup_evidence AS be ON be.job_id = bj.id CROSS JOIN cutoff GROUP BY bj.service_id) SELECT es.app_name, CAST(EXTRACT(EPOCH FROM (cutoff.as_of - evidence.last_restore_at)) / 86400 AS NUMERIC) AS days_since_restore, (cutoff.as_of - evidence.last_restore_at > es.restore_max_age_days * INTERVAL '1 day') AS overdue FROM eligible_services AS es JOIN evidence ON evidence.service_id = es.service_id CROSS JOIN cutoff WHERE evidence.fresh_backup_at IS NOT NULL AND evidence.last_restore_at IS NOT NULL ORDER BY es.app_name",
+  "seconds": 37.2,
+  "errors": [],
+  "timeline": [
+    [
+      "react_sql_agent",
+      "start",
+      0.3
+    ],
+    [
+      "react_sql_agent",
+      "end",
+      37.2
+    ],
+    [
+      "format_and_respond",
+      "start",
+      37.2
+    ],
+    [
+      "format_and_respond",
+      "end",
+      37.2
+    ]
+  ]
+}

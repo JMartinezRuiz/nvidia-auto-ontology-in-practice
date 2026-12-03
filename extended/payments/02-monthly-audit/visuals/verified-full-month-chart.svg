@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="337" viewBox="0 0 820 337" role="img">
+<title>November payment-volume audit</title>
+<rect x="0" y="0" width="820.000" height="337" rx="13" fill="#f5f8fc"/>
+<g font-family="system-ui,Segoe UI,sans-serif">
+<text x="29" y="46" font-size="28" font-weight="750" fill="#163047" text-anchor="start">November payment-volume audit</text>
+<text x="30" y="73" font-size="14" font-weight="400" fill="#163047" text-anchor="start">November 1–30, 2026 · only the full month · distinct payment orders</text>
+<rect x="30" y="105" width="13.000" height="13" rx="3" fill="#2462b2"/>
+<text x="50" y="117" font-size="13" font-weight="600" fill="#163047" text-anchor="start">Received</text>
+<rect x="147" y="105" width="13.000" height="13" rx="3" fill="#147d72"/>
+<text x="167" y="117" font-size="13" font-weight="600" fill="#163047" text-anchor="start">Sent</text>
+<path d="M255.0 135V268" stroke="#d3e0ee"/>
+<text x="255.0" y="287" font-size="11" font-weight="500" fill="#163047" text-anchor="middle">0</text>
+<path d="M352.0 135V268" stroke="#d3e0ee"/>
+<text x="352.0" y="287" font-size="11" font-weight="500" fill="#163047" text-anchor="middle">1,000</text>
+<path d="M449.0 135V268" stroke="#d3e0ee"/>
+<text x="449.0" y="287" font-size="11" font-weight="500" fill="#163047" text-anchor="middle">2,000</text>
+<path d="M546.0 135V268" stroke="#d3e0ee"/>
+<text x="546.0" y="287" font-size="11" font-weight="500" fill="#163047" text-anchor="middle">3,000</text>
+<path d="M643.0 135V268" stroke="#d3e0ee"/>
+<text x="643.0" y="287" font-size="11" font-weight="500" fill="#163047" text-anchor="middle">4,000</text>
+<path d="M740.0 135V268" stroke="#d3e0ee"/>
+<text x="740.0" y="287" font-size="11" font-weight="500" fill="#163047" text-anchor="middle">5,000</text>
+<text x="30" y="168" font-size="16" font-weight="700" fill="#163047" text-anchor="start">FEDWIRE</text>
+<rect x="255" y="145" width="191.284" height="15" rx="3" fill="#2462b2"/>
+<text x="453.284" y="157" font-size="11" font-weight="700" fill="#163047" text-anchor="start">1,972</text>
+<rect x="255" y="165" width="423.599" height="15" rx="3" fill="#147d72"/>
+<text x="685.5989999999999" y="177" font-size="11" font-weight="700" fill="#163047" text-anchor="start">4,367</text>
+<text x="30" y="222" font-size="16" font-weight="700" fill="#163047" text-anchor="start">SWIFT</text>
+<rect x="255" y="199" width="149.768" height="15" rx="3" fill="#2462b2"/>
+<text x="411.76800000000003" y="211" font-size="11" font-weight="700" fill="#163047" text-anchor="start">1,544</text>
+<rect x="255" y="219" width="304.871" height="15" rx="3" fill="#147d72"/>
+<text x="566.871" y="231" font-size="11" font-weight="700" fill="#163047" text-anchor="start">3,143</text>
+<text x="30" y="316" font-size="12" font-weight="550" fill="#3f5670" text-anchor="start">Synthetic Payment Lab · reconstructed from verified rows (not a chat screenshot)</text>
+</g></svg>

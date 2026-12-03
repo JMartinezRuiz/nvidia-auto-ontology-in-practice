@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="244" viewBox="0 0 880 244" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title id="t">One payment, two possible months</title>
+<desc id="d">A real row from the synthetic replay, in Eastern Time: a Fedwire payment taken in on Friday October 30 at 5:05 pm and first sent on Monday November 2 at 9:00 am. Counted by intake date it belongs to October. Counted by first dispatch, the clock the question asked for and the generated SQL used, it belongs to November.</desc>
+<rect width="880" height="244" fill="#ffffff"/>
+<rect x="340" y="62" width="100" height="114" fill="#f3f5f7"/>
+<rect x="440" y="62" width="100" height="114" fill="#f3f5f7"/>
+<path d="M40 62V176" stroke="#d1d9e0" stroke-width="1"/>
+<path d="M140 62V176" stroke="#d1d9e0" stroke-width="1"/>
+<path d="M240 62V176" stroke="#d1d9e0" stroke-width="1"/>
+<path d="M340 62V176" stroke="#d1d9e0" stroke-width="1"/>
+<path d="M440 62V176" stroke="#d1d9e0" stroke-width="1"/>
+<path d="M540 62V176" stroke="#d1d9e0" stroke-width="1"/>
+<path d="M640 62V176" stroke="#d1d9e0" stroke-width="1"/>
+<path d="M740 62V176" stroke="#d1d9e0" stroke-width="1"/>
+<path d="M840 62V176" stroke="#d1d9e0" stroke-width="1"/>
+<text x="90.0" y="52" font-size="12.5" fill="#59636e" text-anchor="middle">Wed 28</text>
+<text x="190.0" y="52" font-size="12.5" fill="#59636e" text-anchor="middle">Thu 29</text>
+<text x="290.0" y="52" font-size="12.5" fill="#59636e" text-anchor="middle">Fri 30</text>
+<text x="390.0" y="52" font-size="12.5" fill="#59636e" text-anchor="middle">Sat 31</text>
+<text x="490.0" y="52" font-size="12.5" fill="#59636e" text-anchor="middle">Sun 1</text>
+<text x="590.0" y="52" font-size="12.5" fill="#59636e" text-anchor="middle">Mon 2</text>
+<text x="690.0" y="52" font-size="12.5" fill="#59636e" text-anchor="middle">Tue 3</text>
+<text x="790.0" y="52" font-size="12.5" fill="#59636e" text-anchor="middle">Wed 4</text>
+<path d="M440 12V232" stroke="#1f2328" stroke-width="1.5"/>
+<text x="428" y="26" font-size="15" fill="#1f2328" font-weight="700" text-anchor="end">October</text>
+<text x="452" y="26" font-size="15" fill="#1f2328" font-weight="700">November</text>
+<path d="M311.2 132H577.5" stroke="#1f2328" stroke-width="2"/>
+<circle cx="311.2" cy="132" r="7.25" fill="#ffffff" stroke="#d9622b" stroke-width="2.5"/>
+<circle cx="577.5" cy="132" r="8.5" fill="#2462b2"/>
+<text x="320.18055555555554" y="98" font-size="13.5" fill="#1f2328" font-weight="600" text-anchor="end">taken in</text>
+<text x="320.18055555555554" y="115" font-size="12.5" fill="#59636e" text-anchor="end">Fri 5:05 pm</text>
+<text x="568.5" y="98" font-size="13.5" fill="#1f2328" font-weight="600">first sent</text>
+<text x="568.5" y="115" font-size="12.5" fill="#59636e">Mon 9:00 am</text>
+<text x="40" y="25" font-size="12" fill="#59636e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">Fedwire · P20261030210543-012790</text>
+<text x="840" y="25" font-size="12.5" fill="#59636e" text-anchor="end">Eastern Time</text>
+<text x="428" y="206" font-size="13.5" fill="#59636e" text-anchor="end">by intake date it is an October payment</text>
+<text x="452" y="206" font-size="13.5" fill="#1f2328" font-weight="600">by first dispatch it is a November payment</text>
+<text x="452" y="225" font-size="12.5" fill="#59636e">the clock the question asked for, and the one the SQL used</text>
+</svg>

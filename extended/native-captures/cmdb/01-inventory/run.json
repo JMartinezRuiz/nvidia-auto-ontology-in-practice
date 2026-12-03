@@ -1,0 +1,21 @@
+{
+  "kind": "new_native_ui_reproduction",
+  "question": "Using only the synthetic CMDB v5 source, how many service instances are present in the snapshot? Include all environments and states. Return one row with a column named total_services.",
+  "elapsed_seconds": 65.817,
+  "target": "sole_default_cmdb_source",
+  "response": "Counts all service instances in the synthetic CMDB v5 snapshot, across every environment and state.",
+  "rows": [
+    {
+      "total_services": 42
+    }
+  ],
+  "observed_events": [
+    "step",
+    "sql",
+    "result",
+    "charts"
+  ],
+  "rows_as_received": [
+    "[{\"total_services\":42}]"
+  ]
+}

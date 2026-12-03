@@ -1,0 +1,12 @@
+bc42263b56c9f5bf805d4916ae0a97080f17c801a84e7614186ecffe496183aa  ./01-weekly-swift/02-progress-and-sql.png
+063264e89a58f7684983c3639f2eba6785b677a5b0e6f58d232ef858333bf600  ./01-weekly-swift/03-answer-and-chart.png
+5b8927849002d28f0b9ad82d9d76c867401cec7792f9961c870732eabd900e2c  ./01-weekly-swift/04-sql-detail.png
+1a9e138f64aa12a890a163a5f3b726ac8ad201e8dc6ef99318d755779c541dcd  ./02-monthly-volume/01-prompt-and-preparing.png
+9004b8f176b63a0af1912152b0b841f5230b72c2c4a55641dd812aa7a9a1fbeb  ./02-monthly-volume/archived-native-answer-and-result.png
+f3713cb4b0b99f5ebfd8b6c5395650a23a06cfa3fd76dda83e2bdcdef7f513f3  ./02-monthly-volume/archived-native-answer-with-sql.png
+2fcccc1e85dbba9990cdea70d518589979cef77ae51ef803230358ca198312fa  ./02-monthly-volume/archived-native-sql-detail.png
+bd8aae29307b024aa90b9db3d6bc227829e5e2bdc0ad602eca132feed5f037c2  ./03-partial-returns/archived-native-answer-and-result.png
+fe183a7d33981582faa152e45d9b10a1e616c09ba3a2bc57f9a7fbfacb430ec2  ./03-partial-returns/archived-native-answer-with-sql.png
+4c26b38fa0dcf3bf018ea0b2af54a3da1dd3561a5cc24fed74079b28a9144ee4  ./03-partial-returns/archived-native-results-amounts.png
+faf3c5fc474ded4a12b6094d4d91e887857bc69d3a3492f5127490bb5ab9ecbf  ./03-partial-returns/archived-native-sql-detail.png
+18852dedef681d65f757c59a740328ac822f390189500f9f6aefb180c529ed87  ./CAPTURES.md

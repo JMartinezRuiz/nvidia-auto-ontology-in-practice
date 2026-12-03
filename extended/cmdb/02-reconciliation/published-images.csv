@@ -1,0 +1,9 @@
+ci_id,published_at,reported_hostname,ne_code,published_firmware,selected_event_id
+ci-storage-a17,2026-12-01T09:10:00Z,harbor-array-01,SIM-NE-370,8.2,rv-q71
+ci-storage-a18,2026-12-01T09:10:00Z,harbor-array-01,SIM-NE-370,8.2,rv-q72
+ci-storage-b21,2026-12-01T09:10:00Z,ledger-array-02,SIM-NE-421,8.0,rv-q73
+ci-storage-b22,2026-12-01T09:10:00Z,ledger-array-02,SIM-NE-421,8.0,rv-q74
+ci-storage-d58,2026-12-01T09:10:00Z,reserve-array-04,SIM-NE-651,8.4,rv-q77
+ci-storage-d59,2026-12-02T09:10:00Z,reserve-array-04,SIM-NE-651,8.4,rv-q78
+ci-storage-c36,2026-12-01T09:10:00Z,shield-array-03,SIM-NE-592,7.9,rv-q75
+ci-storage-c37,2026-12-02T09:10:00Z,shield-array-03,SIM-NE-592,8.1,rv-q76
